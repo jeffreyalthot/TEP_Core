@@ -1,0 +1,193 @@
+{
+  "spec": {
+    "problem": "Riemann",
+    "objective": "Every nontrivial zero of the analytically continued zeta function has real part 1/2.",
+    "unresolved": [
+      "analytic continuation and zero domain",
+      "exclude off-line zeros, not just symmetry"
+    ],
+    "scope": "Reflection symmetry identity; does not exclude off-line zeros.",
+    "binding": {
+      "variables": [
+        "x",
+        "y"
+      ],
+      "premises": [
+        [
+          [
+            [
+              1,
+              0
+            ],
+            "1"
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            "1"
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            "-1"
+          ]
+        ]
+      ],
+      "target": [
+        [
+          [
+            2,
+            0
+          ],
+          "-3"
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          "-2"
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          "4"
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          "1"
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          "-1"
+        ]
+      ]
+    }
+  },
+  "fingerprint": "99cfa44518e345cfc12da3391bb71ba41cea50d97d739af373e1fbd86fd6dd62",
+  "attempts": [
+    {
+      "degree": 0,
+      "status": "UNKNOWN",
+      "certificate": null,
+      "seconds": 0.0013209429998823907
+    },
+    {
+      "degree": 1,
+      "status": "LOCAL_PROVED",
+      "certificate": {
+        "variables": [
+          "x",
+          "y"
+        ],
+        "premises": [
+          [
+            [
+              [
+                1,
+                0
+              ],
+              "1"
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              "1"
+            ],
+            [
+              [
+                0,
+                0
+              ],
+              "-1"
+            ]
+          ]
+        ],
+        "target": [
+          [
+            [
+              2,
+              0
+            ],
+            "-3"
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            "-2"
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            "4"
+          ],
+          [
+            [
+              0,
+              2
+            ],
+            "1"
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            "-1"
+          ]
+        ],
+        "multipliers": [
+          [
+            [
+              [
+                1,
+                0
+              ],
+              "-3"
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              "1"
+            ],
+            [
+              [
+                0,
+                0
+              ],
+              "1"
+            ]
+          ]
+        ],
+        "candidate_order": [
+          2,
+          1,
+          0
+        ],
+        "degree": 1
+      },
+      "seconds": 0.004388588999972853
+    }
+  ],
+  "global_status": "NOT_PROVED_BY_TEP"
+}

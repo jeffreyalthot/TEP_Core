@@ -1,0 +1,598 @@
+{
+  "problem": "BSD",
+  "fingerprint": "fa73412f328244809d096458ded704c66c73cae9d69bb4380add5ba449a01a0c",
+  "global_status": "NOT_PROVED_BY_TEP",
+  "official_status": "OPEN",
+  "obligation": "Prove rank equals order of vanishing of L at 1.",
+  "stages": [
+    {
+      "degree": 0,
+      "targets": [
+        {
+          "target": "y**4 - (x**3 - x)**2",
+          "status": "UNKNOWN",
+          "certificate": null
+        },
+        {
+          "target": "-x**4 + x**2 + x*y**2",
+          "status": "UNKNOWN",
+          "certificate": null
+        }
+      ],
+      "discovered": [],
+      "seconds": 0.004843519000019114
+    },
+    {
+      "degree": 1,
+      "targets": [
+        {
+          "target": "y**4 - (x**3 - x)**2",
+          "status": "UNKNOWN",
+          "certificate": null
+        },
+        {
+          "target": "-x**4 + x**2 + x*y**2",
+          "status": "CERTIFIED_CONDITIONAL",
+          "certificate": {
+            "variables": [
+              "x",
+              "y"
+            ],
+            "premises": [
+              [
+                [
+                  [
+                    3,
+                    0
+                  ],
+                  "-1"
+                ],
+                [
+                  [
+                    1,
+                    0
+                  ],
+                  "1"
+                ],
+                [
+                  [
+                    0,
+                    2
+                  ],
+                  "1"
+                ]
+              ]
+            ],
+            "target": [
+              [
+                [
+                  4,
+                  0
+                ],
+                "-1"
+              ],
+              [
+                [
+                  2,
+                  0
+                ],
+                "1"
+              ],
+              [
+                [
+                  1,
+                  2
+                ],
+                "1"
+              ]
+            ],
+            "multipliers": [
+              [
+                [
+                  [
+                    1,
+                    0
+                  ],
+                  "1"
+                ]
+              ]
+            ],
+            "candidate_order": [
+              2,
+              0,
+              1
+            ],
+            "degree": 1
+          }
+        }
+      ],
+      "discovered": [
+        {
+          "expression": "x**4 - x**2 - x*y**2",
+          "certificate": {
+            "variables": [
+              "x",
+              "y"
+            ],
+            "premises": [
+              [
+                [
+                  [
+                    3,
+                    0
+                  ],
+                  "-1"
+                ],
+                [
+                  [
+                    1,
+                    0
+                  ],
+                  "1"
+                ],
+                [
+                  [
+                    0,
+                    2
+                  ],
+                  "1"
+                ]
+              ]
+            ],
+            "target": [
+              [
+                [
+                  4,
+                  0
+                ],
+                "1"
+              ],
+              [
+                [
+                  2,
+                  0
+                ],
+                "-1"
+              ],
+              [
+                [
+                  1,
+                  2
+                ],
+                "-1"
+              ]
+            ],
+            "multipliers": [
+              [
+                [
+                  [
+                    1,
+                    0
+                  ],
+                  "-1"
+                ]
+              ]
+            ],
+            "candidate_order": [
+              1,
+              2,
+              0
+            ],
+            "degree": 1
+          }
+        },
+        {
+          "expression": "x**3*y - x*y - y**3",
+          "certificate": {
+            "variables": [
+              "x",
+              "y"
+            ],
+            "premises": [
+              [
+                [
+                  [
+                    3,
+                    0
+                  ],
+                  "-1"
+                ],
+                [
+                  [
+                    1,
+                    0
+                  ],
+                  "1"
+                ],
+                [
+                  [
+                    0,
+                    2
+                  ],
+                  "1"
+                ]
+              ]
+            ],
+            "target": [
+              [
+                [
+                  3,
+                  1
+                ],
+                "1"
+              ],
+              [
+                [
+                  1,
+                  1
+                ],
+                "-1"
+              ],
+              [
+                [
+                  0,
+                  3
+                ],
+                "-1"
+              ]
+            ],
+            "multipliers": [
+              [
+                [
+                  [
+                    0,
+                    1
+                  ],
+                  "-1"
+                ]
+              ]
+            ],
+            "candidate_order": [
+              0,
+              1,
+              2
+            ],
+            "degree": 1
+          }
+        }
+      ],
+      "seconds": 0.01125021299992568
+    },
+    {
+      "degree": 2,
+      "targets": [
+        {
+          "target": "y**4 - (x**3 - x)**2",
+          "status": "UNKNOWN",
+          "certificate": null
+        },
+        {
+          "target": "-x**4 + x**2 + x*y**2",
+          "status": "CERTIFIED_CONDITIONAL",
+          "certificate": {
+            "variables": [
+              "x",
+              "y"
+            ],
+            "premises": [
+              [
+                [
+                  [
+                    3,
+                    0
+                  ],
+                  "-1"
+                ],
+                [
+                  [
+                    1,
+                    0
+                  ],
+                  "1"
+                ],
+                [
+                  [
+                    0,
+                    2
+                  ],
+                  "1"
+                ]
+              ]
+            ],
+            "target": [
+              [
+                [
+                  4,
+                  0
+                ],
+                "-1"
+              ],
+              [
+                [
+                  2,
+                  0
+                ],
+                "1"
+              ],
+              [
+                [
+                  1,
+                  2
+                ],
+                "1"
+              ]
+            ],
+            "multipliers": [
+              [
+                [
+                  [
+                    1,
+                    0
+                  ],
+                  "1"
+                ]
+              ]
+            ],
+            "candidate_order": [
+              3,
+              0,
+              5,
+              1,
+              2,
+              4
+            ],
+            "degree": 2
+          }
+        }
+      ],
+      "discovered": [
+        {
+          "expression": "x**5 - x**2*y**2 - x - y**2",
+          "certificate": {
+            "variables": [
+              "x",
+              "y"
+            ],
+            "premises": [
+              [
+                [
+                  [
+                    3,
+                    0
+                  ],
+                  "-1"
+                ],
+                [
+                  [
+                    1,
+                    0
+                  ],
+                  "1"
+                ],
+                [
+                  [
+                    0,
+                    2
+                  ],
+                  "1"
+                ]
+              ]
+            ],
+            "target": [
+              [
+                [
+                  5,
+                  0
+                ],
+                "1"
+              ],
+              [
+                [
+                  2,
+                  2
+                ],
+                "-1"
+              ],
+              [
+                [
+                  1,
+                  0
+                ],
+                "-1"
+              ],
+              [
+                [
+                  0,
+                  2
+                ],
+                "-1"
+              ]
+            ],
+            "multipliers": [
+              [
+                [
+                  [
+                    2,
+                    0
+                  ],
+                  "-1"
+                ],
+                [
+                  [
+                    0,
+                    0
+                  ],
+                  "-1"
+                ]
+              ]
+            ],
+            "candidate_order": [
+              1,
+              3,
+              4,
+              5,
+              0,
+              2
+            ],
+            "degree": 2
+          }
+        },
+        {
+          "expression": "x**4*y - x**2*y - x*y**3",
+          "certificate": {
+            "variables": [
+              "x",
+              "y"
+            ],
+            "premises": [
+              [
+                [
+                  [
+                    3,
+                    0
+                  ],
+                  "-1"
+                ],
+                [
+                  [
+                    1,
+                    0
+                  ],
+                  "1"
+                ],
+                [
+                  [
+                    0,
+                    2
+                  ],
+                  "1"
+                ]
+              ]
+            ],
+            "target": [
+              [
+                [
+                  4,
+                  1
+                ],
+                "1"
+              ],
+              [
+                [
+                  2,
+                  1
+                ],
+                "-1"
+              ],
+              [
+                [
+                  1,
+                  3
+                ],
+                "-1"
+              ]
+            ],
+            "multipliers": [
+              [
+                [
+                  [
+                    1,
+                    1
+                  ],
+                  "-1"
+                ]
+              ]
+            ],
+            "candidate_order": [
+              3,
+              2,
+              5,
+              0,
+              1,
+              4
+            ],
+            "degree": 2
+          }
+        },
+        {
+          "expression": "x**4 - x**2 - x*y**2",
+          "certificate": {
+            "variables": [
+              "x",
+              "y"
+            ],
+            "premises": [
+              [
+                [
+                  [
+                    3,
+                    0
+                  ],
+                  "-1"
+                ],
+                [
+                  [
+                    1,
+                    0
+                  ],
+                  "1"
+                ],
+                [
+                  [
+                    0,
+                    2
+                  ],
+                  "1"
+                ]
+              ]
+            ],
+            "target": [
+              [
+                [
+                  4,
+                  0
+                ],
+                "1"
+              ],
+              [
+                [
+                  2,
+                  0
+                ],
+                "-1"
+              ],
+              [
+                [
+                  1,
+                  2
+                ],
+                "-1"
+              ]
+            ],
+            "multipliers": [
+              [
+                [
+                  [
+                    1,
+                    0
+                  ],
+                  "-1"
+                ]
+              ]
+            ],
+            "candidate_order": [
+              4,
+              0,
+              5,
+              3,
+              1,
+              2
+            ],
+            "degree": 2
+          }
+        }
+      ],
+      "seconds": 0.02174676000004183
+    }
+  ]
+}

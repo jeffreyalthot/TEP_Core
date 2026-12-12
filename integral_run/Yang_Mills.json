@@ -1,0 +1,51 @@
+{
+  "spec": {
+    "problem": "Yang_Mills",
+    "objective": "For every compact simple gauge group construct a nontrivial quantum Yang\u2013Mills theory on R^4 satisfying the required axioms, with a strictly positive mass gap.",
+    "unresolved": [
+      "continuum quantum field construction",
+      "axioms and spectral gap"
+    ],
+    "scope": "Jacobi identity, off-diagonal coefficient for three traceless 2x2 matrices; no mass-gap implication.",
+    "binding": {
+      "variables": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "x",
+        "y",
+        "z",
+        "w",
+        "m"
+      ],
+      "premises": [],
+      "target": []
+    }
+  },
+  "fingerprint": "5f8ae0a5e8f361db32a7ed8a49d267c8d54b480cdd2f86d3d904a9983370c475",
+  "attempts": [
+    {
+      "degree": 0,
+      "status": "LOCAL_PROVED",
+      "certificate": {
+        "variables": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "x",
+          "y",
+          "z",
+          "w",
+          "m"
+        ],
+        "premises": [],
+        "target": [],
+        "multipliers": []
+      },
+      "seconds": 9.742999964146293e-06
+    }
+  ],
+  "global_status": "NOT_PROVED_BY_TEP"
+}

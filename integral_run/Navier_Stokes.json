@@ -1,0 +1,156 @@
+{
+  "spec": {
+    "problem": "Navier_Stokes",
+    "objective": "Establish one of the admissible Clay alternatives A\u2013D for 3D incompressible Navier\u2013Stokes, including initial data, forcing and domain conditions.",
+    "unresolved": [
+      "PDE function spaces and initial data",
+      "global estimates or admissible breakdown"
+    ],
+    "scope": "Trace identity for a traceless two-dimensional velocity-gradient model.",
+    "binding": {
+      "variables": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "premises": [
+        [
+          [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            "1"
+          ],
+          [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            "1"
+          ]
+        ]
+      ],
+      "target": [
+        [
+          [
+            2,
+            0,
+            0,
+            0
+          ],
+          "-1"
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          "1"
+        ]
+      ]
+    }
+  },
+  "fingerprint": "4b8b9233249b387d085a69c948107a36695f67446ded7386fc932aadd45b75a2",
+  "attempts": [
+    {
+      "degree": 0,
+      "status": "UNKNOWN",
+      "certificate": null,
+      "seconds": 0.0008399190001000534
+    },
+    {
+      "degree": 1,
+      "status": "LOCAL_PROVED",
+      "certificate": {
+        "variables": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "premises": [
+          [
+            [
+              [
+                1,
+                0,
+                0,
+                0
+              ],
+              "1"
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              "1"
+            ]
+          ]
+        ],
+        "target": [
+          [
+            [
+              2,
+              0,
+              0,
+              0
+            ],
+            "-1"
+          ],
+          [
+            [
+              0,
+              0,
+              0,
+              2
+            ],
+            "1"
+          ]
+        ],
+        "multipliers": [
+          [
+            [
+              [
+                1,
+                0,
+                0,
+                0
+              ],
+              "-1"
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              "1"
+            ]
+          ]
+        ],
+        "candidate_order": [
+          2,
+          3,
+          0,
+          1,
+          4
+        ],
+        "degree": 1
+      },
+      "seconds": 0.0038033410000934964
+    }
+  ],
+  "global_status": "NOT_PROVED_BY_TEP"
+}

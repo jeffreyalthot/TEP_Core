@@ -1,0 +1,203 @@
+{
+  "spec": {
+    "problem": "Hodge",
+    "objective": "For every smooth complex projective variety and codimension p, every rational Hodge class of type (p,p) is a rational linear combination of algebraic cycle classes.",
+    "unresolved": [
+      "cohomology and Hodge decomposition",
+      "cycle class map and surjectivity"
+    ],
+    "scope": "Formal linear dependence identity, not cycle-class surjectivity.",
+    "binding": {
+      "variables": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "premises": [
+        [
+          [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            "1"
+          ],
+          [
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            "-1"
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            "1"
+          ],
+          [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            "-1"
+          ]
+        ]
+      ],
+      "target": [
+        [
+          [
+            1,
+            0,
+            0,
+            1
+          ],
+          "1"
+        ],
+        [
+          [
+            0,
+            1,
+            1,
+            0
+          ],
+          "-1"
+        ]
+      ]
+    }
+  },
+  "fingerprint": "a25df87aef63b6019d3481a245310b21515e40ffd36565149177afa1bf4868c5",
+  "attempts": [
+    {
+      "degree": 0,
+      "status": "UNKNOWN",
+      "certificate": null,
+      "seconds": 0.001279417999967336
+    },
+    {
+      "degree": 1,
+      "status": "LOCAL_PROVED",
+      "certificate": {
+        "variables": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "premises": [
+          [
+            [
+              [
+                1,
+                0,
+                0,
+                0
+              ],
+              "1"
+            ],
+            [
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              "-1"
+            ]
+          ],
+          [
+            [
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              "1"
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              "-1"
+            ]
+          ]
+        ],
+        "target": [
+          [
+            [
+              1,
+              0,
+              0,
+              1
+            ],
+            "1"
+          ],
+          [
+            [
+              0,
+              1,
+              1,
+              0
+            ],
+            "-1"
+          ]
+        ],
+        "multipliers": [
+          [
+            [
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              "1"
+            ]
+          ],
+          [
+            [
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              "-1"
+            ]
+          ]
+        ],
+        "candidate_order": [
+          5,
+          7,
+          9,
+          1,
+          3,
+          2,
+          0,
+          4,
+          6,
+          8
+        ],
+        "degree": 1
+      },
+      "seconds": 0.007942659000036656
+    }
+  ],
+  "global_status": "NOT_PROVED_BY_TEP"
+}
