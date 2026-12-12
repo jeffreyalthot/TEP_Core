@@ -1,0 +1,16 @@
+test_antisymmetry (test_nonlinear.Nonlinear.test_antisymmetry) ... ok
+test_curvature (test_nonlinear.Nonlinear.test_curvature) ... ok
+test_divergence (test_nonlinear.Nonlinear.test_divergence) ... ok
+test_fake_global (test_nonlinear.Nonlinear.test_fake_global) ... ok
+test_gauge (test_nonlinear.Nonlinear.test_gauge) ... ok
+test_interactions (test_nonlinear.Nonlinear.test_interactions) ... ok
+test_missing_pair (test_nonlinear.Nonlinear.test_missing_pair) ... ok
+test_nonreal (test_nonlinear.Nonlinear.test_nonreal) ... ok
+test_shear (test_nonlinear.Nonlinear.test_shear) ... ok
+test_tamper (test_nonlinear.Nonlinear.test_tamper) ... ok
+test_viscosity (test_nonlinear.Nonlinear.test_viscosity) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.322s
+
+OK

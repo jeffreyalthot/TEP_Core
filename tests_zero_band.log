@@ -1,0 +1,11 @@
+test_bad_height (test_zero_band.ZeroBandTests.test_bad_height) ... ok
+test_bad_margin (test_zero_band.ZeroBandTests.test_bad_margin) ... ok
+test_maximum (test_zero_band.ZeroBandTests.test_maximum) ... ok
+test_negative (test_zero_band.ZeroBandTests.test_negative) ... ok
+test_no_claim (test_zero_band.ZeroBandTests.test_no_claim) ... ok
+test_scope (test_zero_band.ZeroBandTests.test_scope) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.011s
+
+OK

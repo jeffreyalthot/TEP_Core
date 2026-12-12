@@ -1,0 +1,13 @@
+test_degree_above_old_cap (test_unbounded.Tests.test_degree_above_old_cap) ... ok
+test_insufficient_degree (test_unbounded.Tests.test_insufficient_degree) ... ok
+test_monomials (test_unbounded.Tests.test_monomials) ... ok
+test_nonmember (test_unbounded.Tests.test_nonmember) ... ok
+test_resume (test_unbounded.Tests.test_resume) ... ok
+test_tamper (test_unbounded.Tests.test_tamper) ... ok
+test_generated (test_extension.ExtensionTests.test_generated) ... ok
+test_invalid (test_extension.ExtensionTests.test_invalid) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.281s
+
+OK

@@ -1,0 +1,9 @@
+test_identity (test_semantic_v41.SemanticTests.test_identity) ... ok
+test_malformed (test_semantic_v41.SemanticTests.test_malformed) ... ok
+test_resume (test_semantic_v41.SemanticTests.test_resume) ... ok
+test_seven (test_semantic_v41.SemanticTests.test_seven) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK

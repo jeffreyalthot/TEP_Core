@@ -1,0 +1,11 @@
+test_binding (test_autonomous.AutonomousTests.test_binding) ... ok
+test_local (test_autonomous.AutonomousTests.test_local) ... ok
+test_residual (test_autonomous.AutonomousTests.test_residual) ... ok
+test_resume (test_autonomous.AutonomousTests.test_resume) ... ok
+test_seven (test_autonomous.AutonomousTests.test_seven) ... ok
+test_tamper (test_autonomous.AutonomousTests.test_tamper) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.165s
+
+OK

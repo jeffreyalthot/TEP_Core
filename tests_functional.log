@@ -1,0 +1,92 @@
+test_complexe (test_algebre.TestAlgebre.test_complexe) ... ok
+test_derivee (test_algebre.TestAlgebre.test_derivee) ... ok
+test_exhaustif (test_algebre.TestAlgebre.test_exhaustif) ... ok
+test_factor (test_algebre.TestAlgebre.test_factor) ... ok
+test_integrale (test_algebre.TestAlgebre.test_integrale) ... ok
+test_limite (test_algebre.TestAlgebre.test_limite) ... ok
+test_lineaire (test_algebre.TestAlgebre.test_lineaire) ... ok
+test_pole (test_algebre.TestAlgebre.test_pole) ... ok
+test_quadratique (test_algebre.TestAlgebre.test_quadratique) ... ok
+test_refus (test_algebre.TestAlgebre.test_refus) ... ok
+test_systeme (test_algebre.TestAlgebre.test_systeme) ... ok
+test_tep (test_algebre.TestAlgebre.test_tep) ... ok
+test_echec (test_core.TestCore.test_echec) ... ok
+test_equation (test_core.TestCore.test_equation) ... ok
+test_hasard (test_core.TestCore.test_hasard) ... ok
+test_silence (test_core.TestCore.test_silence) ... ok
+test_validation (test_core.TestCore.test_validation) ... ok
+test_arret_original (test_core.TestFidelite.test_arret_original) ... ok
+test_autre_preimage (test_core.TestFidelite.test_autre_preimage) ... ok
+test_parametres (test_core.TestFidelite.test_parametres) ... ok
+test_silence_original (test_core.TestFidelite.test_silence_original) ... ok
+test_zero (test_core.TestFidelite.test_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.217s
+
+OK
+test_all (test_prover.ProverTests.test_all) ... ok
+test_empty (test_prover.ProverTests.test_empty) ... ok
+test_symmetry (test_prover.ProverTests.test_symmetry) ... ok
+test_certificates (test_integral.IntegralTests.test_certificates) ... ok
+test_jacobi (test_integral.IntegralTests.test_jacobi) ... ok
+test_bad_index (test_logic.LogicTests.test_bad_index) ... ok
+test_budget (test_logic.LogicTests.test_budget) ... ok
+test_chain (test_logic.LogicTests.test_chain) ... ok
+test_forged (test_logic.LogicTests.test_forged) ... ok
+test_millennium (test_logic.LogicTests.test_millennium) ... ok
+test_open (test_logic.LogicTests.test_open) ... ok
+test_wrong_goal (test_logic.LogicTests.test_wrong_goal) ... ok
+test_budget (test_quantified.Tests.test_budget) ... ok
+test_existential_witness (test_quantified.Tests.test_existential_witness) ... ok
+test_fake_premise (test_quantified.Tests.test_fake_premise) ... ok
+test_no_universal_from_instance (test_quantified.Tests.test_no_universal_from_instance) ... ok
+test_repeated_variable (test_quantified.Tests.test_repeated_variable) ... ok
+test_seven (test_quantified.Tests.test_seven) ... ok
+test_tampered (test_quantified.Tests.test_tampered) ... ok
+test_transitive (test_quantified.Tests.test_transitive) ... ok
+test_unbound (test_quantified.Tests.test_unbound) ... ok
+test_wrong_goal (test_quantified.Tests.test_wrong_goal) ... ok
+test_bad_generalization (test_deduction.Deduction.test_bad_generalization) ... ok
+test_bad_witness (test_deduction.Deduction.test_bad_witness) ... ok
+test_capture (test_deduction.Deduction.test_capture) ... ok
+test_contradiction (test_deduction.Deduction.test_contradiction) ... ok
+test_existential (test_deduction.Deduction.test_existential) ... ok
+test_exists_elim (test_deduction.Deduction.test_exists_elim) ... ok
+test_induction (test_deduction.Deduction.test_induction) ... ok
+test_universal (test_deduction.Deduction.test_universal) ... ok
+test_unknown (test_deduction.Deduction.test_unknown) ... ok
+test_alternating (test_series.TestSeries.test_alternating) ... ok
+test_divergent (test_series.TestSeries.test_divergent) ... ok
+test_exhaustion (test_series.TestSeries.test_exhaustion) ... ok
+test_geometric (test_series.TestSeries.test_geometric) ... ok
+test_negative_ratio (test_series.TestSeries.test_negative_ratio) ... ok
+test_p (test_series.TestSeries.test_p) ... ok
+test_search (test_series.TestSeries.test_search) ... ok
+test_tampered (test_series.TestSeries.test_tampered) ... ok
+test_tighter (test_series.TestSeries.test_tighter) ... ok
+test_domain (test_complex.ComplexTests.test_domain) ... ok
+test_exp_zero (test_complex.ComplexTests.test_exp_zero) ... ok
+test_flag (test_complex.ComplexTests.test_flag) ... ok
+test_inconclusive (test_complex.ComplexTests.test_inconclusive) ... ok
+test_log_one (test_complex.ComplexTests.test_log_one) ... ok
+test_region (test_complex.ComplexTests.test_region) ... ok
+test_rounding (test_complex.ComplexTests.test_rounding) ... ok
+test_search (test_complex.ComplexTests.test_search) ... ok
+test_tamper (test_complex.ComplexTests.test_tamper) ... ok
+test_decay (test_functional.Functional.test_decay) ... ok
+test_divergence (test_functional.Functional.test_divergence) ... ok
+test_energy (test_functional.Functional.test_energy) ... ok
+test_forgery (test_functional.Functional.test_forgery) ... ok
+test_gradient (test_functional.Functional.test_gradient) ... ok
+test_limit (test_functional.Functional.test_limit) ... ok
+test_non_solenoidal (test_functional.Functional.test_non_solenoidal) ... ok
+test_reality (test_functional.Functional.test_reality) ... ok
+test_search (test_functional.Functional.test_search) ... ok
+test_sobolev (test_functional.Functional.test_sobolev) ... ok
+test_tail (test_functional.Functional.test_tail) ... ok
+
+----------------------------------------------------------------------
+Ran 60 tests in 0.437s
+
+OK

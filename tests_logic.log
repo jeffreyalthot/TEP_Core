@@ -1,0 +1,44 @@
+test_complexe (test_algebre.TestAlgebre.test_complexe) ... ok
+test_derivee (test_algebre.TestAlgebre.test_derivee) ... ok
+test_exhaustif (test_algebre.TestAlgebre.test_exhaustif) ... ok
+test_factor (test_algebre.TestAlgebre.test_factor) ... ok
+test_integrale (test_algebre.TestAlgebre.test_integrale) ... ok
+test_limite (test_algebre.TestAlgebre.test_limite) ... ok
+test_lineaire (test_algebre.TestAlgebre.test_lineaire) ... ok
+test_pole (test_algebre.TestAlgebre.test_pole) ... ok
+test_quadratique (test_algebre.TestAlgebre.test_quadratique) ... ok
+test_refus (test_algebre.TestAlgebre.test_refus) ... ok
+test_systeme (test_algebre.TestAlgebre.test_systeme) ... ok
+test_tep (test_algebre.TestAlgebre.test_tep) ... ok
+test_echec (test_core.TestCore.test_echec) ... ok
+test_equation (test_core.TestCore.test_equation) ... ok
+test_hasard (test_core.TestCore.test_hasard) ... ok
+test_silence (test_core.TestCore.test_silence) ... ok
+test_validation (test_core.TestCore.test_validation) ... ok
+test_arret_original (test_core.TestFidelite.test_arret_original) ... ok
+test_autre_preimage (test_core.TestFidelite.test_autre_preimage) ... ok
+test_parametres (test_core.TestFidelite.test_parametres) ... ok
+test_silence_original (test_core.TestFidelite.test_silence_original) ... ok
+test_zero (test_core.TestFidelite.test_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.194s
+
+OK
+test_all (test_prover.ProverTests.test_all) ... ok
+test_empty (test_prover.ProverTests.test_empty) ... ok
+test_symmetry (test_prover.ProverTests.test_symmetry) ... ok
+test_certificates (test_integral.IntegralTests.test_certificates) ... ok
+test_jacobi (test_integral.IntegralTests.test_jacobi) ... ok
+test_bad_index (test_logic.LogicTests.test_bad_index) ... ok
+test_budget (test_logic.LogicTests.test_budget) ... ok
+test_chain (test_logic.LogicTests.test_chain) ... ok
+test_forged (test_logic.LogicTests.test_forged) ... ok
+test_millennium (test_logic.LogicTests.test_millennium) ... ok
+test_open (test_logic.LogicTests.test_open) ... ok
+test_wrong_goal (test_logic.LogicTests.test_wrong_goal) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.304s
+
+OK
