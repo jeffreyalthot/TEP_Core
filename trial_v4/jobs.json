@@ -1,0 +1,3415 @@
+[
+  {
+    "job": {
+      "problem": "BSD",
+      "kind": "polynomial",
+      "level": 0,
+      "budget": 200
+    },
+    "result": {
+      "method": "ideal",
+      "status": "UNKNOWN",
+      "columns": 4,
+      "certificate": null,
+      "plan": {
+        "method": "ideal",
+        "degree": 0
+      },
+      "original_residual": "0",
+      "seconds": 1.667798841000149
+    }
+  },
+  {
+    "job": {
+      "problem": "BSD",
+      "kind": "logic",
+      "level": 0,
+      "budget": 200
+    },
+    "result": {
+      "proof": null,
+      "attempts": 7,
+      "residuals": [
+        {
+          "context": [
+            [
+              "p",
+              "elliptic_curve_over_Q",
+              "?v0"
+            ]
+          ],
+          "goal": [
+            "p",
+            "rank_equals_order",
+            "?v0"
+          ],
+          "reason": "DEPTH"
+        },
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "imp",
+                [
+                  "p",
+                  "elliptic_curve_over_Q",
+                  "?v0"
+                ],
+                [
+                  "p",
+                  "rank_equals_order",
+                  "?v0"
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "false"
+          ],
+          "reason": "DEPTH"
+        },
+        {
+          "context": [],
+          "goal": [
+            "imp",
+            [
+              "p",
+              "elliptic_curve_over_Q",
+              "?v0"
+            ],
+            [
+              "p",
+              "rank_equals_order",
+              "?v0"
+            ]
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        },
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "all",
+                "?x",
+                [
+                  "imp",
+                  [
+                    "p",
+                    "elliptic_curve_over_Q",
+                    "?x"
+                  ],
+                  [
+                    "p",
+                    "rank_equals_order",
+                    "?x"
+                  ]
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "all",
+            "?x",
+            [
+              "imp",
+              [
+                "p",
+                "elliptic_curve_over_Q",
+                "?x"
+              ],
+              [
+                "p",
+                "rank_equals_order",
+                "?x"
+              ]
+            ]
+          ],
+          "reason": "DEPTH"
+        },
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "all",
+                "?x",
+                [
+                  "imp",
+                  [
+                    "p",
+                    "elliptic_curve_over_Q",
+                    "?x"
+                  ],
+                  [
+                    "p",
+                    "rank_equals_order",
+                    "?x"
+                  ]
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "false"
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        },
+        {
+          "context": [],
+          "goal": [
+            "all",
+            "?x",
+            [
+              "imp",
+              [
+                "p",
+                "elliptic_curve_over_Q",
+                "?x"
+              ],
+              [
+                "p",
+                "rank_equals_order",
+                "?x"
+              ]
+            ]
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        }
+      ],
+      "status": "UNKNOWN",
+      "seconds": 1.5600406769999609
+    }
+  },
+  {
+    "job": {
+      "problem": "Hodge",
+      "kind": "polynomial",
+      "level": 0,
+      "budget": 200
+    },
+    "result": {
+      "method": "ideal",
+      "status": "UNKNOWN",
+      "columns": 2,
+      "certificate": null,
+      "plan": {
+        "method": "ideal",
+        "degree": 0
+      },
+      "original_residual": "0",
+      "seconds": 2.0749153990000195
+    }
+  },
+  {
+    "job": {
+      "problem": "Hodge",
+      "kind": "logic",
+      "level": 0,
+      "budget": 200
+    },
+    "result": {
+      "proof": null,
+      "attempts": 7,
+      "residuals": [
+        {
+          "context": [
+            [
+              "p",
+              "rational_Hodge_class",
+              "?v0"
+            ]
+          ],
+          "goal": [
+            "ex",
+            "?c",
+            [
+              "p",
+              "algebraic_cycle_represents",
+              "?c",
+              "?v0"
+            ]
+          ],
+          "reason": "DEPTH"
+        },
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "imp",
+                [
+                  "p",
+                  "rational_Hodge_class",
+                  "?v0"
+                ],
+                [
+                  "ex",
+                  "?c",
+                  [
+                    "p",
+                    "algebraic_cycle_represents",
+                    "?c",
+                    "?v0"
+                  ]
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "false"
+          ],
+          "reason": "DEPTH"
+        },
+        {
+          "context": [],
+          "goal": [
+            "imp",
+            [
+              "p",
+              "rational_Hodge_class",
+              "?v0"
+            ],
+            [
+              "ex",
+              "?c",
+              [
+                "p",
+                "algebraic_cycle_represents",
+                "?c",
+                "?v0"
+              ]
+            ]
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        },
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "all",
+                "?x",
+                [
+                  "imp",
+                  [
+                    "p",
+                    "rational_Hodge_class",
+                    "?x"
+                  ],
+                  [
+                    "ex",
+                    "?c",
+                    [
+                      "p",
+                      "algebraic_cycle_represents",
+                      "?c",
+                      "?x"
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "all",
+            "?x",
+            [
+              "imp",
+              [
+                "p",
+                "rational_Hodge_class",
+                "?x"
+              ],
+              [
+                "ex",
+                "?c",
+                [
+                  "p",
+                  "algebraic_cycle_represents",
+                  "?c",
+                  "?x"
+                ]
+              ]
+            ]
+          ],
+          "reason": "DEPTH"
+        },
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "all",
+                "?x",
+                [
+                  "imp",
+                  [
+                    "p",
+                    "rational_Hodge_class",
+                    "?x"
+                  ],
+                  [
+                    "ex",
+                    "?c",
+                    [
+                      "p",
+                      "algebraic_cycle_represents",
+                      "?c",
+                      "?x"
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "false"
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        },
+        {
+          "context": [],
+          "goal": [
+            "all",
+            "?x",
+            [
+              "imp",
+              [
+                "p",
+                "rational_Hodge_class",
+                "?x"
+              ],
+              [
+                "ex",
+                "?c",
+                [
+                  "p",
+                  "algebraic_cycle_represents",
+                  "?c",
+                  "?x"
+                ]
+              ]
+            ]
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        }
+      ],
+      "status": "UNKNOWN",
+      "seconds": 1.481965895999565
+    }
+  },
+  {
+    "job": {
+      "problem": "P_NP",
+      "kind": "polynomial",
+      "level": 0,
+      "budget": 200
+    },
+    "result": {
+      "method": "ideal",
+      "status": "UNKNOWN",
+      "columns": 3,
+      "certificate": null,
+      "plan": {
+        "method": "ideal",
+        "degree": 0
+      },
+      "original_residual": "0",
+      "seconds": 1.2188674489998448
+    }
+  },
+  {
+    "job": {
+      "problem": "P_NP",
+      "kind": "logic",
+      "level": 0,
+      "budget": 200
+    },
+    "result": {
+      "proof": null,
+      "attempts": 4,
+      "residuals": [
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "p",
+                "P_equals_NP"
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "p",
+            "P_equals_NP"
+          ],
+          "reason": "DEPTH"
+        },
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "p",
+                "P_equals_NP"
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "false"
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        },
+        {
+          "context": [],
+          "goal": [
+            "p",
+            "P_equals_NP"
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        }
+      ],
+      "status": "UNKNOWN",
+      "seconds": 1.2154478419997758
+    }
+  },
+  {
+    "job": {
+      "problem": "P_NP",
+      "kind": "logic",
+      "level": 0,
+      "budget": 200,
+      "formula": [
+        "imp",
+        [
+          "p",
+          "P_equals_NP"
+        ],
+        [
+          "false"
+        ]
+      ]
+    },
+    "result": {
+      "proof": null,
+      "attempts": 5,
+      "residuals": [
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "imp",
+                [
+                  "p",
+                  "P_equals_NP"
+                ],
+                [
+                  "false"
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "imp",
+            [
+              "p",
+              "P_equals_NP"
+            ],
+            [
+              "false"
+            ]
+          ],
+          "reason": "DEPTH"
+        },
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "imp",
+                [
+                  "p",
+                  "P_equals_NP"
+                ],
+                [
+                  "false"
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "false"
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        },
+        {
+          "context": [
+            [
+              "p",
+              "P_equals_NP"
+            ]
+          ],
+          "goal": [
+            "false"
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        },
+        {
+          "context": [],
+          "goal": [
+            "imp",
+            [
+              "p",
+              "P_equals_NP"
+            ],
+            [
+              "false"
+            ]
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        }
+      ],
+      "status": "UNKNOWN",
+      "seconds": 1.399040831000093
+    }
+  },
+  {
+    "job": {
+      "problem": "Poincare",
+      "kind": "polynomial",
+      "level": 0,
+      "budget": 200
+    },
+    "result": {
+      "method": "ideal",
+      "status": "LOCAL_CERTIFIED",
+      "columns": 1,
+      "certificate": {
+        "variables": [
+          "x",
+          "y",
+          "z",
+          "w"
+        ],
+        "premises": [
+          [
+            [
+              [
+                2,
+                0,
+                0,
+                0
+              ],
+              "1"
+            ],
+            [
+              [
+                0,
+                2,
+                0,
+                0
+              ],
+              "1"
+            ],
+            [
+              [
+                0,
+                0,
+                2,
+                0
+              ],
+              "1"
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                2
+              ],
+              "1"
+            ],
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              "-1"
+            ]
+          ]
+        ],
+        "target": [
+          [
+            [
+              2,
+              0,
+              0,
+              0
+            ],
+            "1"
+          ],
+          [
+            [
+              0,
+              2,
+              0,
+              0
+            ],
+            "1"
+          ],
+          [
+            [
+              0,
+              0,
+              2,
+              0
+            ],
+            "1"
+          ],
+          [
+            [
+              0,
+              0,
+              0,
+              2
+            ],
+            "1"
+          ],
+          [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            "-1"
+          ]
+        ],
+        "multipliers": [
+          [
+            [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              "1"
+            ]
+          ]
+        ],
+        "degree": 0
+      },
+      "plan": {
+        "method": "ideal",
+        "degree": 0
+      },
+      "original_residual": "0",
+      "seconds": 2.065417974000411
+    }
+  },
+  {
+    "job": {
+      "problem": "Poincare",
+      "kind": "logic",
+      "level": 0,
+      "budget": 200
+    },
+    "result": {
+      "proof": null,
+      "attempts": 7,
+      "residuals": [
+        {
+          "context": [
+            [
+              "p",
+              "closed_simply_connected_3_manifold",
+              "?v0"
+            ]
+          ],
+          "goal": [
+            "p",
+            "homeomorphic_S3",
+            "?v0"
+          ],
+          "reason": "DEPTH"
+        },
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "imp",
+                [
+                  "p",
+                  "closed_simply_connected_3_manifold",
+                  "?v0"
+                ],
+                [
+                  "p",
+                  "homeomorphic_S3",
+                  "?v0"
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "false"
+          ],
+          "reason": "DEPTH"
+        },
+        {
+          "context": [],
+          "goal": [
+            "imp",
+            [
+              "p",
+              "closed_simply_connected_3_manifold",
+              "?v0"
+            ],
+            [
+              "p",
+              "homeomorphic_S3",
+              "?v0"
+            ]
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        },
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "all",
+                "?x",
+                [
+                  "imp",
+                  [
+                    "p",
+                    "closed_simply_connected_3_manifold",
+                    "?x"
+                  ],
+                  [
+                    "p",
+                    "homeomorphic_S3",
+                    "?x"
+                  ]
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "all",
+            "?x",
+            [
+              "imp",
+              [
+                "p",
+                "closed_simply_connected_3_manifold",
+                "?x"
+              ],
+              [
+                "p",
+                "homeomorphic_S3",
+                "?x"
+              ]
+            ]
+          ],
+          "reason": "DEPTH"
+        },
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "all",
+                "?x",
+                [
+                  "imp",
+                  [
+                    "p",
+                    "closed_simply_connected_3_manifold",
+                    "?x"
+                  ],
+                  [
+                    "p",
+                    "homeomorphic_S3",
+                    "?x"
+                  ]
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "false"
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        },
+        {
+          "context": [],
+          "goal": [
+            "all",
+            "?x",
+            [
+              "imp",
+              [
+                "p",
+                "closed_simply_connected_3_manifold",
+                "?x"
+              ],
+              [
+                "p",
+                "homeomorphic_S3",
+                "?x"
+              ]
+            ]
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        }
+      ],
+      "status": "UNKNOWN",
+      "seconds": 2.3843563640002685
+    }
+  },
+  {
+    "job": {
+      "problem": "Riemann",
+      "kind": "polynomial",
+      "level": 0,
+      "budget": 200
+    },
+    "result": {
+      "method": "radical",
+      "status": "OUTSIDE_IDEAL",
+      "residual": "1",
+      "plan": {
+        "method": "radical",
+        "degree": 0
+      },
+      "original_residual": "1 - 2*y",
+      "witness": {
+        "status": "LOCAL_COUNTERMODEL",
+        "attempts": 2,
+        "witness": [
+          "0",
+          "1"
+        ],
+        "target_value": "-1"
+      },
+      "seconds": 1.5130686919992513
+    }
+  },
+  {
+    "job": {
+      "problem": "Riemann",
+      "kind": "logic",
+      "level": 0,
+      "budget": 200
+    },
+    "result": {
+      "proof": null,
+      "attempts": 7,
+      "residuals": [
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "imp",
+                [
+                  "p",
+                  "nontrivial_zeta_zero",
+                  "?v0"
+                ],
+                [
+                  "p",
+                  "real_part_one_half",
+                  "?v0"
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "false"
+          ],
+          "reason": "DEPTH"
+        },
+        {
+          "context": [
+            [
+              "p",
+              "nontrivial_zeta_zero",
+              "?v0"
+            ]
+          ],
+          "goal": [
+            "p",
+            "real_part_one_half",
+            "?v0"
+          ],
+          "reason": "DEPTH"
+        },
+        {
+          "context": [],
+          "goal": [
+            "imp",
+            [
+              "p",
+              "nontrivial_zeta_zero",
+              "?v0"
+            ],
+            [
+              "p",
+              "real_part_one_half",
+              "?v0"
+            ]
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        },
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "all",
+                "?x",
+                [
+                  "imp",
+                  [
+                    "p",
+                    "nontrivial_zeta_zero",
+                    "?x"
+                  ],
+                  [
+                    "p",
+                    "real_part_one_half",
+                    "?x"
+                  ]
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "all",
+            "?x",
+            [
+              "imp",
+              [
+                "p",
+                "nontrivial_zeta_zero",
+                "?x"
+              ],
+              [
+                "p",
+                "real_part_one_half",
+                "?x"
+              ]
+            ]
+          ],
+          "reason": "DEPTH"
+        },
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "all",
+                "?x",
+                [
+                  "imp",
+                  [
+                    "p",
+                    "nontrivial_zeta_zero",
+                    "?x"
+                  ],
+                  [
+                    "p",
+                    "real_part_one_half",
+                    "?x"
+                  ]
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "false"
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        },
+        {
+          "context": [],
+          "goal": [
+            "all",
+            "?x",
+            [
+              "imp",
+              [
+                "p",
+                "nontrivial_zeta_zero",
+                "?x"
+              ],
+              [
+                "p",
+                "real_part_one_half",
+                "?x"
+              ]
+            ]
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        }
+      ],
+      "status": "UNKNOWN",
+      "seconds": 1.2906001350002043
+    }
+  },
+  {
+    "job": {
+      "problem": "Navier_Stokes",
+      "kind": "polynomial",
+      "level": 0,
+      "budget": 200
+    },
+    "result": {
+      "method": "ideal",
+      "status": "UNKNOWN",
+      "columns": 2,
+      "certificate": null,
+      "plan": {
+        "method": "ideal",
+        "degree": 0
+      },
+      "original_residual": "0",
+      "seconds": 1.4470273200004158
+    }
+  },
+  {
+    "job": {
+      "problem": "Navier_Stokes",
+      "kind": "logic",
+      "level": 0,
+      "budget": 200
+    },
+    "result": {
+      "proof": null,
+      "attempts": 7,
+      "residuals": [
+        {
+          "context": [
+            [
+              "p",
+              "admissible_initial_data",
+              "?v0"
+            ]
+          ],
+          "goal": [
+            "p",
+            "global_smooth_solution",
+            "?v0"
+          ],
+          "reason": "DEPTH"
+        },
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "imp",
+                [
+                  "p",
+                  "admissible_initial_data",
+                  "?v0"
+                ],
+                [
+                  "p",
+                  "global_smooth_solution",
+                  "?v0"
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "false"
+          ],
+          "reason": "DEPTH"
+        },
+        {
+          "context": [],
+          "goal": [
+            "imp",
+            [
+              "p",
+              "admissible_initial_data",
+              "?v0"
+            ],
+            [
+              "p",
+              "global_smooth_solution",
+              "?v0"
+            ]
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        },
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "all",
+                "?x",
+                [
+                  "imp",
+                  [
+                    "p",
+                    "admissible_initial_data",
+                    "?x"
+                  ],
+                  [
+                    "p",
+                    "global_smooth_solution",
+                    "?x"
+                  ]
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "all",
+            "?x",
+            [
+              "imp",
+              [
+                "p",
+                "admissible_initial_data",
+                "?x"
+              ],
+              [
+                "p",
+                "global_smooth_solution",
+                "?x"
+              ]
+            ]
+          ],
+          "reason": "DEPTH"
+        },
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "all",
+                "?x",
+                [
+                  "imp",
+                  [
+                    "p",
+                    "admissible_initial_data",
+                    "?x"
+                  ],
+                  [
+                    "p",
+                    "global_smooth_solution",
+                    "?x"
+                  ]
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "false"
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        },
+        {
+          "context": [],
+          "goal": [
+            "all",
+            "?x",
+            [
+              "imp",
+              [
+                "p",
+                "admissible_initial_data",
+                "?x"
+              ],
+              [
+                "p",
+                "global_smooth_solution",
+                "?x"
+              ]
+            ]
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        }
+      ],
+      "status": "UNKNOWN",
+      "seconds": 1.3700086019998707
+    }
+  },
+  {
+    "job": {
+      "problem": "Yang_Mills",
+      "kind": "polynomial",
+      "level": 0,
+      "budget": 200
+    },
+    "result": {
+      "method": "ideal",
+      "status": "UNKNOWN",
+      "columns": 2,
+      "certificate": null,
+      "plan": {
+        "method": "ideal",
+        "degree": 0
+      },
+      "original_residual": "0",
+      "seconds": 1.3316359259997625
+    }
+  },
+  {
+    "job": {
+      "problem": "Yang_Mills",
+      "kind": "logic",
+      "level": 0,
+      "budget": 200
+    },
+    "result": {
+      "proof": null,
+      "attempts": 7,
+      "residuals": [
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "imp",
+                [
+                  "p",
+                  "compact_simple_gauge_group",
+                  "?v0"
+                ],
+                [
+                  "ex",
+                  "?q",
+                  [
+                    "and",
+                    [
+                      "p",
+                      "quantum_YM_theory",
+                      "?v0",
+                      "?q"
+                    ],
+                    [
+                      "p",
+                      "positive_mass_gap",
+                      "?q"
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "false"
+          ],
+          "reason": "DEPTH"
+        },
+        {
+          "context": [
+            [
+              "p",
+              "compact_simple_gauge_group",
+              "?v0"
+            ]
+          ],
+          "goal": [
+            "ex",
+            "?q",
+            [
+              "and",
+              [
+                "p",
+                "quantum_YM_theory",
+                "?v0",
+                "?q"
+              ],
+              [
+                "p",
+                "positive_mass_gap",
+                "?q"
+              ]
+            ]
+          ],
+          "reason": "DEPTH"
+        },
+        {
+          "context": [],
+          "goal": [
+            "imp",
+            [
+              "p",
+              "compact_simple_gauge_group",
+              "?v0"
+            ],
+            [
+              "ex",
+              "?q",
+              [
+                "and",
+                [
+                  "p",
+                  "quantum_YM_theory",
+                  "?v0",
+                  "?q"
+                ],
+                [
+                  "p",
+                  "positive_mass_gap",
+                  "?q"
+                ]
+              ]
+            ]
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        },
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "all",
+                "?x",
+                [
+                  "imp",
+                  [
+                    "p",
+                    "compact_simple_gauge_group",
+                    "?x"
+                  ],
+                  [
+                    "ex",
+                    "?q",
+                    [
+                      "and",
+                      [
+                        "p",
+                        "quantum_YM_theory",
+                        "?x",
+                        "?q"
+                      ],
+                      [
+                        "p",
+                        "positive_mass_gap",
+                        "?q"
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "all",
+            "?x",
+            [
+              "imp",
+              [
+                "p",
+                "compact_simple_gauge_group",
+                "?x"
+              ],
+              [
+                "ex",
+                "?q",
+                [
+                  "and",
+                  [
+                    "p",
+                    "quantum_YM_theory",
+                    "?x",
+                    "?q"
+                  ],
+                  [
+                    "p",
+                    "positive_mass_gap",
+                    "?q"
+                  ]
+                ]
+              ]
+            ]
+          ],
+          "reason": "DEPTH"
+        },
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "all",
+                "?x",
+                [
+                  "imp",
+                  [
+                    "p",
+                    "compact_simple_gauge_group",
+                    "?x"
+                  ],
+                  [
+                    "ex",
+                    "?q",
+                    [
+                      "and",
+                      [
+                        "p",
+                        "quantum_YM_theory",
+                        "?x",
+                        "?q"
+                      ],
+                      [
+                        "p",
+                        "positive_mass_gap",
+                        "?q"
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "false"
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        },
+        {
+          "context": [],
+          "goal": [
+            "all",
+            "?x",
+            [
+              "imp",
+              [
+                "p",
+                "compact_simple_gauge_group",
+                "?x"
+              ],
+              [
+                "ex",
+                "?q",
+                [
+                  "and",
+                  [
+                    "p",
+                    "quantum_YM_theory",
+                    "?x",
+                    "?q"
+                  ],
+                  [
+                    "p",
+                    "positive_mass_gap",
+                    "?q"
+                  ]
+                ]
+              ]
+            ]
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        }
+      ],
+      "status": "UNKNOWN",
+      "seconds": 1.3994792970006529
+    }
+  },
+  {
+    "job": {
+      "problem": "BSD",
+      "kind": "logic",
+      "formula": [
+        "all",
+        "?v0",
+        [
+          "imp",
+          [
+            "p",
+            "elliptic_curve_over_Q",
+            "?v0"
+          ],
+          [
+            "p",
+            "rank_equals_order",
+            "?v0"
+          ]
+        ]
+      ],
+      "level": 1,
+      "budget": 200
+    },
+    "result": {
+      "proof": null,
+      "attempts": 11,
+      "residuals": [
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "all",
+                "?v0",
+                [
+                  "imp",
+                  [
+                    "p",
+                    "elliptic_curve_over_Q",
+                    "?v0"
+                  ],
+                  [
+                    "p",
+                    "rank_equals_order",
+                    "?v0"
+                  ]
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "imp",
+            [
+              "p",
+              "elliptic_curve_over_Q",
+              "?v1"
+            ],
+            [
+              "p",
+              "rank_equals_order",
+              "?v1"
+            ]
+          ],
+          "reason": "DEPTH"
+        },
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "all",
+                "?v0",
+                [
+                  "imp",
+                  [
+                    "p",
+                    "elliptic_curve_over_Q",
+                    "?v0"
+                  ],
+                  [
+                    "p",
+                    "rank_equals_order",
+                    "?v0"
+                  ]
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "all",
+            "?v0",
+            [
+              "imp",
+              [
+                "p",
+                "elliptic_curve_over_Q",
+                "?v0"
+              ],
+              [
+                "p",
+                "rank_equals_order",
+                "?v0"
+              ]
+            ]
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        },
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "all",
+                "?v0",
+                [
+                  "imp",
+                  [
+                    "p",
+                    "elliptic_curve_over_Q",
+                    "?v0"
+                  ],
+                  [
+                    "p",
+                    "rank_equals_order",
+                    "?v0"
+                  ]
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "false"
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        },
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "imp",
+                [
+                  "p",
+                  "elliptic_curve_over_Q",
+                  "?v1"
+                ],
+                [
+                  "p",
+                  "rank_equals_order",
+                  "?v1"
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "imp",
+            [
+              "p",
+              "elliptic_curve_over_Q",
+              "?v1"
+            ],
+            [
+              "p",
+              "rank_equals_order",
+              "?v1"
+            ]
+          ],
+          "reason": "DEPTH"
+        },
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "imp",
+                [
+                  "p",
+                  "elliptic_curve_over_Q",
+                  "?v1"
+                ],
+                [
+                  "p",
+                  "rank_equals_order",
+                  "?v1"
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "false"
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        },
+        {
+          "context": [
+            [
+              "p",
+              "elliptic_curve_over_Q",
+              "?v1"
+            ],
+            [
+              "imp",
+              [
+                "p",
+                "rank_equals_order",
+                "?v1"
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "false"
+          ],
+          "reason": "DEPTH"
+        },
+        {
+          "context": [
+            [
+              "p",
+              "elliptic_curve_over_Q",
+              "?v1"
+            ]
+          ],
+          "goal": [
+            "p",
+            "rank_equals_order",
+            "?v1"
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        },
+        {
+          "context": [],
+          "goal": [
+            "imp",
+            [
+              "p",
+              "elliptic_curve_over_Q",
+              "?v1"
+            ],
+            [
+              "p",
+              "rank_equals_order",
+              "?v1"
+            ]
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        },
+        {
+          "context": [],
+          "goal": [
+            "all",
+            "?v0",
+            [
+              "imp",
+              [
+                "p",
+                "elliptic_curve_over_Q",
+                "?v0"
+              ],
+              [
+                "p",
+                "rank_equals_order",
+                "?v0"
+              ]
+            ]
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        }
+      ],
+      "status": "UNKNOWN",
+      "seconds": 1.2444052350001584
+    }
+  },
+  {
+    "job": {
+      "problem": "BSD",
+      "kind": "representation",
+      "formula": [
+        "all",
+        "?v0",
+        [
+          "imp",
+          [
+            "p",
+            "elliptic_curve_over_Q",
+            "?v0"
+          ],
+          [
+            "p",
+            "rank_equals_order",
+            "?v0"
+          ]
+        ]
+      ],
+      "level": 1,
+      "budget": 200
+    },
+    "result": {
+      "status": "UNSUPPORTED",
+      "residual": "UNSUPPORTED_QUANTIFIER_OR_OPERATOR",
+      "seconds": 1.3314130850003494
+    }
+  },
+  {
+    "job": {
+      "problem": "BSD",
+      "kind": "logic",
+      "formula": [
+        "all",
+        "?v0",
+        [
+          "imp",
+          [
+            "imp",
+            [
+              "imp",
+              [
+                "p",
+                "elliptic_curve_over_Q",
+                "?v0"
+              ],
+              [
+                "p",
+                "rank_equals_order",
+                "?v0"
+              ]
+            ],
+            [
+              "false"
+            ]
+          ],
+          [
+            "false"
+          ]
+        ]
+      ],
+      "level": 1,
+      "budget": 200
+    },
+    "result": {
+      "proof": null,
+      "attempts": 12,
+      "residuals": [
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "imp",
+                [
+                  "p",
+                  "elliptic_curve_over_Q",
+                  "?v1"
+                ],
+                [
+                  "p",
+                  "rank_equals_order",
+                  "?v1"
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "imp",
+            [
+              "p",
+              "elliptic_curve_over_Q",
+              "?v1"
+            ],
+            [
+              "p",
+              "rank_equals_order",
+              "?v1"
+            ]
+          ],
+          "reason": "DEPTH"
+        },
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "imp",
+                [
+                  "p",
+                  "elliptic_curve_over_Q",
+                  "?v1"
+                ],
+                [
+                  "p",
+                  "rank_equals_order",
+                  "?v1"
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "false"
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        },
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "p",
+                      "elliptic_curve_over_Q",
+                      "?v1"
+                    ],
+                    [
+                      "p",
+                      "rank_equals_order",
+                      "?v1"
+                    ]
+                  ],
+                  [
+                    "false"
+                  ]
+                ],
+                [
+                  "false"
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "imp",
+            [
+              "imp",
+              [
+                "imp",
+                [
+                  "p",
+                  "elliptic_curve_over_Q",
+                  "?v1"
+                ],
+                [
+                  "p",
+                  "rank_equals_order",
+                  "?v1"
+                ]
+              ],
+              [
+                "false"
+              ]
+            ],
+            [
+              "false"
+            ]
+          ],
+          "reason": "DEPTH"
+        },
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "p",
+                      "elliptic_curve_over_Q",
+                      "?v1"
+                    ],
+                    [
+                      "p",
+                      "rank_equals_order",
+                      "?v1"
+                    ]
+                  ],
+                  [
+                    "false"
+                  ]
+                ],
+                [
+                  "false"
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "false"
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        },
+        {
+          "context": [],
+          "goal": [
+            "imp",
+            [
+              "imp",
+              [
+                "imp",
+                [
+                  "p",
+                  "elliptic_curve_over_Q",
+                  "?v1"
+                ],
+                [
+                  "p",
+                  "rank_equals_order",
+                  "?v1"
+                ]
+              ],
+              [
+                "false"
+              ]
+            ],
+            [
+              "false"
+            ]
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        },
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "all",
+                "?v0",
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "imp",
+                      [
+                        "p",
+                        "elliptic_curve_over_Q",
+                        "?v0"
+                      ],
+                      [
+                        "p",
+                        "rank_equals_order",
+                        "?v0"
+                      ]
+                    ],
+                    [
+                      "false"
+                    ]
+                  ],
+                  [
+                    "false"
+                  ]
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "imp",
+            [
+              "imp",
+              [
+                "imp",
+                [
+                  "p",
+                  "elliptic_curve_over_Q",
+                  "?v1"
+                ],
+                [
+                  "p",
+                  "rank_equals_order",
+                  "?v1"
+                ]
+              ],
+              [
+                "false"
+              ]
+            ],
+            [
+              "false"
+            ]
+          ],
+          "reason": "DEPTH"
+        },
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "all",
+                "?v0",
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "imp",
+                      [
+                        "p",
+                        "elliptic_curve_over_Q",
+                        "?v0"
+                      ],
+                      [
+                        "p",
+                        "rank_equals_order",
+                        "?v0"
+                      ]
+                    ],
+                    [
+                      "false"
+                    ]
+                  ],
+                  [
+                    "false"
+                  ]
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "all",
+            "?v0",
+            [
+              "imp",
+              [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "p",
+                    "elliptic_curve_over_Q",
+                    "?v0"
+                  ],
+                  [
+                    "p",
+                    "rank_equals_order",
+                    "?v0"
+                  ]
+                ],
+                [
+                  "false"
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        },
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "all",
+                "?v0",
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "imp",
+                      [
+                        "p",
+                        "elliptic_curve_over_Q",
+                        "?v0"
+                      ],
+                      [
+                        "p",
+                        "rank_equals_order",
+                        "?v0"
+                      ]
+                    ],
+                    [
+                      "false"
+                    ]
+                  ],
+                  [
+                    "false"
+                  ]
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "false"
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        },
+        {
+          "context": [],
+          "goal": [
+            "all",
+            "?v0",
+            [
+              "imp",
+              [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "p",
+                    "elliptic_curve_over_Q",
+                    "?v0"
+                  ],
+                  [
+                    "p",
+                    "rank_equals_order",
+                    "?v0"
+                  ]
+                ],
+                [
+                  "false"
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        }
+      ],
+      "status": "UNKNOWN",
+      "seconds": 1.4184615239992127
+    }
+  },
+  {
+    "job": {
+      "problem": "BSD",
+      "kind": "representation",
+      "formula": [
+        "all",
+        "?v0",
+        [
+          "imp",
+          [
+            "imp",
+            [
+              "imp",
+              [
+                "p",
+                "elliptic_curve_over_Q",
+                "?v0"
+              ],
+              [
+                "p",
+                "rank_equals_order",
+                "?v0"
+              ]
+            ],
+            [
+              "false"
+            ]
+          ],
+          [
+            "false"
+          ]
+        ]
+      ],
+      "level": 1,
+      "budget": 200
+    },
+    "result": {
+      "status": "UNSUPPORTED",
+      "residual": "UNSUPPORTED_QUANTIFIER_OR_OPERATOR",
+      "seconds": 1.3588401110000632
+    }
+  },
+  {
+    "job": {
+      "problem": "Hodge",
+      "kind": "logic",
+      "formula": [
+        "all",
+        "?v0",
+        [
+          "imp",
+          [
+            "p",
+            "rational_Hodge_class",
+            "?v0"
+          ],
+          [
+            "ex",
+            "?c",
+            [
+              "p",
+              "algebraic_cycle_represents",
+              "?c",
+              "?v0"
+            ]
+          ]
+        ]
+      ],
+      "level": 1,
+      "budget": 200
+    },
+    "result": {
+      "proof": null,
+      "attempts": 17,
+      "residuals": [
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "all",
+                "?v0",
+                [
+                  "imp",
+                  [
+                    "p",
+                    "rational_Hodge_class",
+                    "?v0"
+                  ],
+                  [
+                    "ex",
+                    "?c",
+                    [
+                      "p",
+                      "algebraic_cycle_represents",
+                      "?c",
+                      "?v0"
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "imp",
+            [
+              "p",
+              "rational_Hodge_class",
+              "?v1"
+            ],
+            [
+              "ex",
+              "?c",
+              [
+                "p",
+                "algebraic_cycle_represents",
+                "?c",
+                "?v1"
+              ]
+            ]
+          ],
+          "reason": "DEPTH"
+        },
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "all",
+                "?v0",
+                [
+                  "imp",
+                  [
+                    "p",
+                    "rational_Hodge_class",
+                    "?v0"
+                  ],
+                  [
+                    "ex",
+                    "?c",
+                    [
+                      "p",
+                      "algebraic_cycle_represents",
+                      "?c",
+                      "?v0"
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "all",
+            "?v0",
+            [
+              "imp",
+              [
+                "p",
+                "rational_Hodge_class",
+                "?v0"
+              ],
+              [
+                "ex",
+                "?c",
+                [
+                  "p",
+                  "algebraic_cycle_represents",
+                  "?c",
+                  "?v0"
+                ]
+              ]
+            ]
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        },
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "all",
+                "?v0",
+                [
+                  "imp",
+                  [
+                    "p",
+                    "rational_Hodge_class",
+                    "?v0"
+                  ],
+                  [
+                    "ex",
+                    "?c",
+                    [
+                      "p",
+                      "algebraic_cycle_represents",
+                      "?c",
+                      "?v0"
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "false"
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        },
+        {
+          "context": [
+            [
+              "p",
+              "rational_Hodge_class",
+              "?v1"
+            ]
+          ],
+          "goal": [
+            "p",
+            "algebraic_cycle_represents",
+            [
+              "S",
+              "?v1"
+            ],
+            "?v1"
+          ],
+          "reason": "DEPTH"
+        },
+        {
+          "context": [
+            [
+              "p",
+              "rational_Hodge_class",
+              "?v1"
+            ]
+          ],
+          "goal": [
+            "p",
+            "algebraic_cycle_represents",
+            [
+              "S",
+              "?c"
+            ],
+            "?v1"
+          ],
+          "reason": "DEPTH"
+        },
+        {
+          "context": [
+            [
+              "p",
+              "rational_Hodge_class",
+              "?v1"
+            ]
+          ],
+          "goal": [
+            "p",
+            "algebraic_cycle_represents",
+            "?c",
+            "?v1"
+          ],
+          "reason": "DEPTH"
+        },
+        {
+          "context": [
+            [
+              "p",
+              "rational_Hodge_class",
+              "?v1"
+            ]
+          ],
+          "goal": [
+            "p",
+            "algebraic_cycle_represents",
+            "0",
+            "?v1"
+          ],
+          "reason": "DEPTH"
+        },
+        {
+          "context": [
+            [
+              "p",
+              "rational_Hodge_class",
+              "?v1"
+            ]
+          ],
+          "goal": [
+            "p",
+            "algebraic_cycle_represents",
+            "?v1",
+            "?v1"
+          ],
+          "reason": "DEPTH"
+        },
+        {
+          "context": [
+            [
+              "p",
+              "rational_Hodge_class",
+              "?v1"
+            ]
+          ],
+          "goal": [
+            "p",
+            "algebraic_cycle_represents",
+            "?v0",
+            "?v1"
+          ],
+          "reason": "DEPTH"
+        },
+        {
+          "context": [
+            [
+              "p",
+              "rational_Hodge_class",
+              "?v1"
+            ],
+            [
+              "imp",
+              [
+                "ex",
+                "?c",
+                [
+                  "p",
+                  "algebraic_cycle_represents",
+                  "?c",
+                  "?v1"
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "false"
+          ],
+          "reason": "DEPTH"
+        },
+        {
+          "context": [
+            [
+              "p",
+              "rational_Hodge_class",
+              "?v1"
+            ]
+          ],
+          "goal": [
+            "ex",
+            "?c",
+            [
+              "p",
+              "algebraic_cycle_represents",
+              "?c",
+              "?v1"
+            ]
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        },
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "imp",
+                [
+                  "p",
+                  "rational_Hodge_class",
+                  "?v1"
+                ],
+                [
+                  "ex",
+                  "?c",
+                  [
+                    "p",
+                    "algebraic_cycle_represents",
+                    "?c",
+                    "?v1"
+                  ]
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "imp",
+            [
+              "p",
+              "rational_Hodge_class",
+              "?v1"
+            ],
+            [
+              "ex",
+              "?c",
+              [
+                "p",
+                "algebraic_cycle_represents",
+                "?c",
+                "?v1"
+              ]
+            ]
+          ],
+          "reason": "DEPTH"
+        },
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "imp",
+                [
+                  "p",
+                  "rational_Hodge_class",
+                  "?v1"
+                ],
+                [
+                  "ex",
+                  "?c",
+                  [
+                    "p",
+                    "algebraic_cycle_represents",
+                    "?c",
+                    "?v1"
+                  ]
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "false"
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        },
+        {
+          "context": [],
+          "goal": [
+            "imp",
+            [
+              "p",
+              "rational_Hodge_class",
+              "?v1"
+            ],
+            [
+              "ex",
+              "?c",
+              [
+                "p",
+                "algebraic_cycle_represents",
+                "?c",
+                "?v1"
+              ]
+            ]
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        },
+        {
+          "context": [],
+          "goal": [
+            "all",
+            "?v0",
+            [
+              "imp",
+              [
+                "p",
+                "rational_Hodge_class",
+                "?v0"
+              ],
+              [
+                "ex",
+                "?c",
+                [
+                  "p",
+                  "algebraic_cycle_represents",
+                  "?c",
+                  "?v0"
+                ]
+              ]
+            ]
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        }
+      ],
+      "status": "UNKNOWN",
+      "seconds": 1.315281954999591
+    }
+  },
+  {
+    "job": {
+      "problem": "Hodge",
+      "kind": "representation",
+      "formula": [
+        "all",
+        "?v0",
+        [
+          "imp",
+          [
+            "p",
+            "rational_Hodge_class",
+            "?v0"
+          ],
+          [
+            "ex",
+            "?c",
+            [
+              "p",
+              "algebraic_cycle_represents",
+              "?c",
+              "?v0"
+            ]
+          ]
+        ]
+      ],
+      "level": 1,
+      "budget": 200
+    },
+    "result": {
+      "status": "UNSUPPORTED",
+      "residual": "UNSUPPORTED_QUANTIFIER_OR_OPERATOR",
+      "seconds": 1.2540392230002908
+    }
+  },
+  {
+    "job": {
+      "problem": "Hodge",
+      "kind": "logic",
+      "formula": [
+        "all",
+        "?v0",
+        [
+          "imp",
+          [
+            "imp",
+            [
+              "imp",
+              [
+                "p",
+                "rational_Hodge_class",
+                "?v0"
+              ],
+              [
+                "ex",
+                "?c",
+                [
+                  "p",
+                  "algebraic_cycle_represents",
+                  "?c",
+                  "?v0"
+                ]
+              ]
+            ],
+            [
+              "false"
+            ]
+          ],
+          [
+            "false"
+          ]
+        ]
+      ],
+      "level": 1,
+      "budget": 200
+    },
+    "result": {
+      "proof": null,
+      "attempts": 12,
+      "residuals": [
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "all",
+                "?v0",
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "imp",
+                      [
+                        "p",
+                        "rational_Hodge_class",
+                        "?v0"
+                      ],
+                      [
+                        "ex",
+                        "?c",
+                        [
+                          "p",
+                          "algebraic_cycle_represents",
+                          "?c",
+                          "?v0"
+                        ]
+                      ]
+                    ],
+                    [
+                      "false"
+                    ]
+                  ],
+                  [
+                    "false"
+                  ]
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "imp",
+            [
+              "imp",
+              [
+                "imp",
+                [
+                  "p",
+                  "rational_Hodge_class",
+                  "?v1"
+                ],
+                [
+                  "ex",
+                  "?c",
+                  [
+                    "p",
+                    "algebraic_cycle_represents",
+                    "?c",
+                    "?v1"
+                  ]
+                ]
+              ],
+              [
+                "false"
+              ]
+            ],
+            [
+              "false"
+            ]
+          ],
+          "reason": "DEPTH"
+        },
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "all",
+                "?v0",
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "imp",
+                      [
+                        "p",
+                        "rational_Hodge_class",
+                        "?v0"
+                      ],
+                      [
+                        "ex",
+                        "?c",
+                        [
+                          "p",
+                          "algebraic_cycle_represents",
+                          "?c",
+                          "?v0"
+                        ]
+                      ]
+                    ],
+                    [
+                      "false"
+                    ]
+                  ],
+                  [
+                    "false"
+                  ]
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "all",
+            "?v0",
+            [
+              "imp",
+              [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "p",
+                    "rational_Hodge_class",
+                    "?v0"
+                  ],
+                  [
+                    "ex",
+                    "?c",
+                    [
+                      "p",
+                      "algebraic_cycle_represents",
+                      "?c",
+                      "?v0"
+                    ]
+                  ]
+                ],
+                [
+                  "false"
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        },
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "all",
+                "?v0",
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "imp",
+                      [
+                        "p",
+                        "rational_Hodge_class",
+                        "?v0"
+                      ],
+                      [
+                        "ex",
+                        "?c",
+                        [
+                          "p",
+                          "algebraic_cycle_represents",
+                          "?c",
+                          "?v0"
+                        ]
+                      ]
+                    ],
+                    [
+                      "false"
+                    ]
+                  ],
+                  [
+                    "false"
+                  ]
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "false"
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        },
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "p",
+                      "rational_Hodge_class",
+                      "?v1"
+                    ],
+                    [
+                      "ex",
+                      "?c",
+                      [
+                        "p",
+                        "algebraic_cycle_represents",
+                        "?c",
+                        "?v1"
+                      ]
+                    ]
+                  ],
+                  [
+                    "false"
+                  ]
+                ],
+                [
+                  "false"
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "imp",
+            [
+              "imp",
+              [
+                "imp",
+                [
+                  "p",
+                  "rational_Hodge_class",
+                  "?v1"
+                ],
+                [
+                  "ex",
+                  "?c",
+                  [
+                    "p",
+                    "algebraic_cycle_represents",
+                    "?c",
+                    "?v1"
+                  ]
+                ]
+              ],
+              [
+                "false"
+              ]
+            ],
+            [
+              "false"
+            ]
+          ],
+          "reason": "DEPTH"
+        },
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "imp",
+                    [
+                      "p",
+                      "rational_Hodge_class",
+                      "?v1"
+                    ],
+                    [
+                      "ex",
+                      "?c",
+                      [
+                        "p",
+                        "algebraic_cycle_represents",
+                        "?c",
+                        "?v1"
+                      ]
+                    ]
+                  ],
+                  [
+                    "false"
+                  ]
+                ],
+                [
+                  "false"
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "false"
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        },
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "imp",
+                [
+                  "p",
+                  "rational_Hodge_class",
+                  "?v1"
+                ],
+                [
+                  "ex",
+                  "?c",
+                  [
+                    "p",
+                    "algebraic_cycle_represents",
+                    "?c",
+                    "?v1"
+                  ]
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "imp",
+            [
+              "p",
+              "rational_Hodge_class",
+              "?v1"
+            ],
+            [
+              "ex",
+              "?c",
+              [
+                "p",
+                "algebraic_cycle_represents",
+                "?c",
+                "?v1"
+              ]
+            ]
+          ],
+          "reason": "DEPTH"
+        },
+        {
+          "context": [
+            [
+              "imp",
+              [
+                "imp",
+                [
+                  "p",
+                  "rational_Hodge_class",
+                  "?v1"
+                ],
+                [
+                  "ex",
+                  "?c",
+                  [
+                    "p",
+                    "algebraic_cycle_represents",
+                    "?c",
+                    "?v1"
+                  ]
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "goal": [
+            "false"
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        },
+        {
+          "context": [],
+          "goal": [
+            "imp",
+            [
+              "imp",
+              [
+                "imp",
+                [
+                  "p",
+                  "rational_Hodge_class",
+                  "?v1"
+                ],
+                [
+                  "ex",
+                  "?c",
+                  [
+                    "p",
+                    "algebraic_cycle_represents",
+                    "?c",
+                    "?v1"
+                  ]
+                ]
+              ],
+              [
+                "false"
+              ]
+            ],
+            [
+              "false"
+            ]
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        },
+        {
+          "context": [],
+          "goal": [
+            "all",
+            "?v0",
+            [
+              "imp",
+              [
+                "imp",
+                [
+                  "imp",
+                  [
+                    "p",
+                    "rational_Hodge_class",
+                    "?v0"
+                  ],
+                  [
+                    "ex",
+                    "?c",
+                    [
+                      "p",
+                      "algebraic_cycle_represents",
+                      "?c",
+                      "?v0"
+                    ]
+                  ]
+                ],
+                [
+                  "false"
+                ]
+              ],
+              [
+                "false"
+              ]
+            ]
+          ],
+          "reason": "NO_VERIFIED_RULE_CHAIN"
+        }
+      ],
+      "status": "UNKNOWN",
+      "seconds": 1.1955919570000333
+    }
+  }
+]

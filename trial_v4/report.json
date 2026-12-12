@@ -1,0 +1,53 @@
+{
+  "scope": "LOCAL_MODELS_AND_ABSTRACT_LOGIC_ONLY",
+  "integral_proofs": 0,
+  "objective": 7,
+  "completed": 22,
+  "pending": 56,
+  "verified_lemmas": 0,
+  "statuses": {
+    "UNKNOWN": 17,
+    "LOCAL_CERTIFIED": 1,
+    "OUTSIDE_IDEAL": 1,
+    "UNSUPPORTED": 3
+  },
+  "synthesized_plans": {
+    "ideal": 6,
+    "radical": 1
+  },
+  "problems": {
+    "Riemann": {
+      "integral": "NOT_PROVED",
+      "jobs": 2
+    },
+    "P_NP": {
+      "integral": "NOT_PROVED",
+      "jobs": 3
+    },
+    "Navier_Stokes": {
+      "integral": "NOT_PROVED",
+      "jobs": 2
+    },
+    "Yang_Mills": {
+      "integral": "NOT_PROVED",
+      "jobs": 2
+    },
+    "BSD": {
+      "integral": "NOT_PROVED",
+      "jobs": 6
+    },
+    "Hodge": {
+      "integral": "NOT_PROVED",
+      "jobs": 5
+    },
+    "Poincare": {
+      "integral": "NOT_PROVED",
+      "jobs": 2
+    }
+  },
+  "optional_tools": {
+    "lean": false,
+    "lake": false,
+    "z3": false
+  }
+}

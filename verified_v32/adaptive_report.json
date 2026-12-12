@@ -1,0 +1,11 @@
+{
+  "integral_proofs": 0,
+  "local_certificates": 6,
+  "abstract_lemmas": 31,
+  "representations": 72,
+  "representation_certificates": 0,
+  "local_countermodels": 1,
+  "events": 35,
+  "round": 5,
+  "scope": "No full formalization. Opaque logic targets and local polynomial models."
+}
