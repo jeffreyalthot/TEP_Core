@@ -1,0 +1,109 @@
+{
+  "scope": "periodic finite Fourier shear field, not global regularity or quantum Yang-Mills",
+  "global_status": "NOT_PROVED_BY_TEP",
+  "energy_certificate": {
+    "modes": [
+      [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          "0",
+          "1/2",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          "0",
+          "1/2",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ]
+      ]
+    ],
+    "viscosity": "1",
+    "order": 1,
+    "cutoff": 0,
+    "energy": "1/2",
+    "gradient": "1/2",
+    "sobolev": "1",
+    "tail": "1/2",
+    "tail_bound": "1/2",
+    "energy_derivative": "-1",
+    "divergence_free": true
+  },
+  "tail_search": {
+    "status": "CERTIFIED",
+    "certificate": {
+      "modes": [
+        [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            "0",
+            "1/2",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            -1,
+            0,
+            0
+          ],
+          [
+            "0",
+            "1/2",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ],
+      "viscosity": "1",
+      "order": 1,
+      "cutoff": 22,
+      "energy": "1/2",
+      "gradient": "1/2",
+      "sobolev": "1",
+      "tail": "0",
+      "tail_bound": "1/24",
+      "energy_derivative": "-1",
+      "divergence_free": true
+    },
+    "trace": [
+      {
+        "cutoff": 22,
+        "bound": "1/24"
+      }
+    ]
+  }
+}

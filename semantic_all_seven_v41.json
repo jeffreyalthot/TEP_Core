@@ -1,0 +1,175 @@
+{
+  "Riemann": {
+    "status": "ABSTRACT_COUNTERMODEL",
+    "model": {
+      "size": 1,
+      "relations": {
+        "nontrivial_zeta_zero/1": [
+          1
+        ],
+        "real_part_one_half/1": [
+          0
+        ]
+      },
+      "constants": {},
+      "successor": [
+        0
+      ]
+    },
+    "tested": 2,
+    "next_offset": 2,
+    "size": 1,
+    "verified": true
+  },
+  "P_NP": {
+    "status": "ABSTRACT_COUNTERMODEL",
+    "model": {
+      "size": 1,
+      "relations": {
+        "P_equals_NP/0": [
+          0
+        ]
+      },
+      "constants": {},
+      "successor": [
+        0
+      ]
+    },
+    "tested": 1,
+    "next_offset": 1,
+    "size": 1,
+    "verified": true
+  },
+  "Navier_Stokes": {
+    "status": "ABSTRACT_COUNTERMODEL",
+    "model": {
+      "size": 1,
+      "relations": {
+        "admissible_initial_data/1": [
+          1
+        ],
+        "global_smooth_solution/1": [
+          0
+        ]
+      },
+      "constants": {},
+      "successor": [
+        0
+      ]
+    },
+    "tested": 2,
+    "next_offset": 2,
+    "size": 1,
+    "verified": true
+  },
+  "Yang_Mills": {
+    "status": "ABSTRACT_COUNTERMODEL",
+    "model": {
+      "size": 1,
+      "relations": {
+        "compact_simple_gauge_group/1": [
+          1
+        ],
+        "positive_mass_gap/1": [
+          0
+        ],
+        "quantum_YM_theory/2": [
+          0
+        ]
+      },
+      "constants": {},
+      "successor": [
+        0
+      ]
+    },
+    "tested": 2,
+    "next_offset": 2,
+    "size": 1,
+    "verified": true
+  },
+  "BSD": {
+    "status": "ABSTRACT_COUNTERMODEL",
+    "model": {
+      "size": 1,
+      "relations": {
+        "elliptic_curve_over_Q/1": [
+          1
+        ],
+        "rank_equals_order/1": [
+          0
+        ]
+      },
+      "constants": {},
+      "successor": [
+        0
+      ]
+    },
+    "tested": 2,
+    "next_offset": 2,
+    "size": 1,
+    "verified": true
+  },
+  "Hodge": {
+    "status": "ABSTRACT_COUNTERMODEL",
+    "model": {
+      "size": 1,
+      "relations": {
+        "algebraic_cycle_represents/2": [
+          0
+        ],
+        "rational_Hodge_class/1": [
+          1
+        ]
+      },
+      "constants": {},
+      "successor": [
+        0
+      ]
+    },
+    "tested": 3,
+    "next_offset": 3,
+    "size": 1,
+    "verified": true
+  },
+  "Poincare": {
+    "status": "ABSTRACT_COUNTERMODEL",
+    "model": {
+      "size": 1,
+      "relations": {
+        "closed_simply_connected_3_manifold/1": [
+          1
+        ],
+        "homeomorphic_S3/1": [
+          0
+        ]
+      },
+      "constants": {},
+      "successor": [
+        0
+      ]
+    },
+    "tested": 2,
+    "next_offset": 2,
+    "size": 1,
+    "verified": true
+  },
+  "P_NP_negative": {
+    "status": "ABSTRACT_COUNTERMODEL",
+    "model": {
+      "size": 1,
+      "relations": {
+        "P_equals_NP/0": [
+          1
+        ]
+      },
+      "constants": {},
+      "successor": [
+        0
+      ]
+    },
+    "tested": 2,
+    "next_offset": 2,
+    "size": 1,
+    "verified": true
+  }
+}

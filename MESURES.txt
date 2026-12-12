@@ -1,0 +1,3 @@
+TEP: 20 sur 20; 2655 tentatives; 0.004532185999977401 s
+Adaptateur: 20 sur 20; 0.0007080649999977595 s
+Algèbre directe: 20 sur 20; 1.382000021976637e-06 s

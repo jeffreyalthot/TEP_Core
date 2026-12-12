@@ -1,0 +1,231 @@
+{
+  "version": "2.13.0",
+  "objective": "7/7",
+  "integral_proofs": 0,
+  "bound": 100,
+  "elapsed_seconds": 0.0008427820002907538,
+  "results": {
+    "Riemann": {
+      "witness": {
+        "a": "9/10",
+        "t": 1
+      },
+      "trace": [
+        [
+          8,
+          true
+        ]
+      ],
+      "scope": "counterexample to symmetry-only inference, not to zeta",
+      "integral_proof": false
+    },
+    "P_NP": {
+      "witness": {
+        "M": 100,
+        "k": 7,
+        "n": 101,
+        "cost": 2535301200456458802993406410752,
+        "extension": "2^n for n>M"
+      },
+      "trace": [
+        [
+          6,
+          true
+        ]
+      ],
+      "scope": "an exponential extension agrees with arbitrary finite observations; not a SAT lower bound",
+      "integral_proof": false
+    },
+    "Navier_Stokes": {
+      "witness": {
+        "N": 74,
+        "threshold": 100,
+        "L2_squared": "1/2",
+        "H2_squared": "29997529/2"
+      },
+      "trace": [
+        [
+          1,
+          false
+        ],
+        [
+          73,
+          true
+        ]
+      ],
+      "scope": "no H2 bound from L2 alone on smooth periodic divergence-free fields",
+      "integral_proof": false
+    },
+    "Yang_Mills": {
+      "witness": {
+        "N": 67,
+        "gap": "1/67"
+      },
+      "trace": [
+        [
+          66,
+          true
+        ]
+      ],
+      "scope": "positive finite gaps do not imply a uniform positive gap; toy operators, not Yang-Mills",
+      "integral_proof": false
+    },
+    "BSD": {
+      "witness": {
+        "a": -2,
+        "b": 0,
+        "P": [
+          2,
+          2
+        ],
+        "counts": [
+          {
+            "a": 3,
+            "b": 0,
+            "p": 5,
+            "counts": [
+              [
+                2,
+                2
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            "N": 10,
+            "trace": -4
+          },
+          {
+            "a": 5,
+            "b": 0,
+            "p": 7,
+            "counts": [
+              [
+                1,
+                0
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                5,
+                0
+              ],
+              [
+                6,
+                2
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            "N": 8,
+            "trace": 0
+          }
+        ],
+        "gcd": 2,
+        "multiple": [
+          "9/4",
+          "-21/8"
+        ]
+      },
+      "trace": [],
+      "scope": "rank >= 1 for this curve using the good-reduction torsion theorem, not analytic rank",
+      "integral_proof": false
+    },
+    "Hodge": {
+      "witness": {
+        "dimension_complex": 2,
+        "type": [
+          2,
+          0
+        ],
+        "target_type": [
+          1,
+          1
+        ],
+        "coefficients": {
+          "dx1_dx2": "1",
+          "dx1_dy2": "I",
+          "dy1_dx2": "I",
+          "dy1_dy2": "-1"
+        }
+      },
+      "trace": [],
+      "scope": "harmonic does not imply type (1,1); not a rational Hodge class counterexample",
+      "integral_proof": false
+    },
+    "Poincare": {
+      "witness": {
+        "x": [
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "y": [
+          2,
+          1,
+          4,
+          3,
+          0
+        ],
+        "relators": [
+          2,
+          3,
+          5
+        ]
+      },
+      "trace": [
+        [
+          22,
+          false
+        ],
+        [
+          93,
+          false
+        ],
+        [
+          59,
+          true
+        ]
+      ],
+      "scope": "trivial abelianization need not imply trivial fundamental group; abstract group example",
+      "integral_proof": false
+    }
+  },
+  "checks": {
+    "Riemann": true,
+    "P_NP": true,
+    "Navier_Stokes": true,
+    "Yang_Mills": true,
+    "BSD": true,
+    "Hodge": true,
+    "Poincare": true,
+    "scope": true
+  }
+}

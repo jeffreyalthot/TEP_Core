@@ -1,0 +1,401 @@
+{
+  "Riemann": {
+    "facts": [
+      [
+        "critical_zero",
+        "object"
+      ]
+    ],
+    "rules": [
+      [
+        [
+          [
+            "critical_zero",
+            "?x"
+          ],
+          [
+            "off_line_excluded",
+            "?x"
+          ]
+        ],
+        [
+          "on_line",
+          "?x"
+        ]
+      ]
+    ],
+    "goal": [
+      "on_line",
+      "object"
+    ],
+    "missing_obligation": "off_line_excluded",
+    "open_run": {
+      "status": "NOT_ENTAILED_IN_HORN_MODEL",
+      "attempts": 2,
+      "proof": []
+    },
+    "conditional": {
+      "status": "PROVED_LOCAL",
+      "attempts": 4,
+      "proof": [
+        {
+          "rule": 0,
+          "parents": [
+            0,
+            1
+          ],
+          "substitution": {
+            "?x": "object"
+          },
+          "atom": [
+            "on_line",
+            "object"
+          ]
+        }
+      ]
+    },
+    "global_status": "NOT_PROVED_BY_TEP"
+  },
+  "P_vs_NP": {
+    "facts": [
+      [
+        "NP_complete_SAT",
+        "object"
+      ]
+    ],
+    "rules": [
+      [
+        [
+          [
+            "NP_complete_SAT",
+            "?x"
+          ],
+          [
+            "polynomial_SAT",
+            "?x"
+          ]
+        ],
+        [
+          "P_equals_NP",
+          "?x"
+        ]
+      ]
+    ],
+    "goal": [
+      "P_equals_NP",
+      "object"
+    ],
+    "missing_obligation": "polynomial_SAT",
+    "open_run": {
+      "status": "NOT_ENTAILED_IN_HORN_MODEL",
+      "attempts": 2,
+      "proof": []
+    },
+    "conditional": {
+      "status": "PROVED_LOCAL",
+      "attempts": 2,
+      "proof": [
+        {
+          "rule": 0,
+          "parents": [
+            0,
+            1
+          ],
+          "substitution": {
+            "?x": "object"
+          },
+          "atom": [
+            "P_equals_NP",
+            "object"
+          ]
+        }
+      ]
+    },
+    "global_status": "NOT_PROVED_BY_TEP"
+  },
+  "Navier_Stokes": {
+    "facts": [
+      [
+        "admissible_data",
+        "object"
+      ]
+    ],
+    "rules": [
+      [
+        [
+          [
+            "admissible_data",
+            "?x"
+          ],
+          [
+            "global_smooth_solution",
+            "?x"
+          ]
+        ],
+        [
+          "existence_regular",
+          "?x"
+        ]
+      ]
+    ],
+    "goal": [
+      "existence_regular",
+      "object"
+    ],
+    "missing_obligation": "global_smooth_solution",
+    "open_run": {
+      "status": "NOT_ENTAILED_IN_HORN_MODEL",
+      "attempts": 2,
+      "proof": []
+    },
+    "conditional": {
+      "status": "PROVED_LOCAL",
+      "attempts": 4,
+      "proof": [
+        {
+          "rule": 0,
+          "parents": [
+            0,
+            1
+          ],
+          "substitution": {
+            "?x": "object"
+          },
+          "atom": [
+            "existence_regular",
+            "object"
+          ]
+        }
+      ]
+    },
+    "global_status": "NOT_PROVED_BY_TEP"
+  },
+  "Yang_Mills": {
+    "facts": [
+      [
+        "axiomatic_theory",
+        "object"
+      ]
+    ],
+    "rules": [
+      [
+        [
+          [
+            "axiomatic_theory",
+            "?x"
+          ],
+          [
+            "positive_gap",
+            "?x"
+          ]
+        ],
+        [
+          "existence_and_gap",
+          "?x"
+        ]
+      ]
+    ],
+    "goal": [
+      "existence_and_gap",
+      "object"
+    ],
+    "missing_obligation": "positive_gap",
+    "open_run": {
+      "status": "NOT_ENTAILED_IN_HORN_MODEL",
+      "attempts": 2,
+      "proof": []
+    },
+    "conditional": {
+      "status": "PROVED_LOCAL",
+      "attempts": 4,
+      "proof": [
+        {
+          "rule": 0,
+          "parents": [
+            0,
+            1
+          ],
+          "substitution": {
+            "?x": "object"
+          },
+          "atom": [
+            "existence_and_gap",
+            "object"
+          ]
+        }
+      ]
+    },
+    "global_status": "NOT_PROVED_BY_TEP"
+  },
+  "BSD": {
+    "facts": [
+      [
+        "elliptic_curve_Q",
+        "object"
+      ]
+    ],
+    "rules": [
+      [
+        [
+          [
+            "elliptic_curve_Q",
+            "?x"
+          ],
+          [
+            "rank_identity",
+            "?x"
+          ]
+        ],
+        [
+          "BSD_rank",
+          "?x"
+        ]
+      ]
+    ],
+    "goal": [
+      "BSD_rank",
+      "object"
+    ],
+    "missing_obligation": "rank_identity",
+    "open_run": {
+      "status": "NOT_ENTAILED_IN_HORN_MODEL",
+      "attempts": 2,
+      "proof": []
+    },
+    "conditional": {
+      "status": "PROVED_LOCAL",
+      "attempts": 4,
+      "proof": [
+        {
+          "rule": 0,
+          "parents": [
+            0,
+            1
+          ],
+          "substitution": {
+            "?x": "object"
+          },
+          "atom": [
+            "BSD_rank",
+            "object"
+          ]
+        }
+      ]
+    },
+    "global_status": "NOT_PROVED_BY_TEP"
+  },
+  "Hodge": {
+    "facts": [
+      [
+        "rational_Hodge_class",
+        "object"
+      ]
+    ],
+    "rules": [
+      [
+        [
+          [
+            "rational_Hodge_class",
+            "?x"
+          ],
+          [
+            "algebraic_cycle_representation",
+            "?x"
+          ]
+        ],
+        [
+          "Hodge_conclusion",
+          "?x"
+        ]
+      ]
+    ],
+    "goal": [
+      "Hodge_conclusion",
+      "object"
+    ],
+    "missing_obligation": "algebraic_cycle_representation",
+    "open_run": {
+      "status": "NOT_ENTAILED_IN_HORN_MODEL",
+      "attempts": 2,
+      "proof": []
+    },
+    "conditional": {
+      "status": "PROVED_LOCAL",
+      "attempts": 3,
+      "proof": [
+        {
+          "rule": 0,
+          "parents": [
+            0,
+            1
+          ],
+          "substitution": {
+            "?x": "object"
+          },
+          "atom": [
+            "Hodge_conclusion",
+            "object"
+          ]
+        }
+      ]
+    },
+    "global_status": "NOT_PROVED_BY_TEP"
+  },
+  "Poincare": {
+    "facts": [
+      [
+        "closed_simply_connected_3_manifold",
+        "object"
+      ]
+    ],
+    "rules": [
+      [
+        [
+          [
+            "closed_simply_connected_3_manifold",
+            "?x"
+          ],
+          [
+            "homeomorphism_S3",
+            "?x"
+          ]
+        ],
+        [
+          "Poincare_conclusion",
+          "?x"
+        ]
+      ]
+    ],
+    "goal": [
+      "Poincare_conclusion",
+      "object"
+    ],
+    "missing_obligation": "homeomorphism_S3",
+    "open_run": {
+      "status": "NOT_ENTAILED_IN_HORN_MODEL",
+      "attempts": 2,
+      "proof": []
+    },
+    "conditional": {
+      "status": "PROVED_LOCAL",
+      "attempts": 3,
+      "proof": [
+        {
+          "rule": 0,
+          "parents": [
+            0,
+            1
+          ],
+          "substitution": {
+            "?x": "object"
+          },
+          "atom": [
+            "Poincare_conclusion",
+            "object"
+          ]
+        }
+      ]
+    },
+    "global_status": "NOT_PROVED_BY_TEP"
+  }
+}

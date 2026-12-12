@@ -1,0 +1,15 @@
+﻿passed,probleme,test,mode,expression,attendu,statut,resultat,restrictions,evaluations,secondes
+True,Riemann,symetrie du produit des facteurs,expand,(x-a)*(x-(1-a)),-a**2 + a + x**2 - x,RESULTAT_SYMBOLIQUE,-a**2 + a + x**2 - x,[],0,0.022452627999996366
+True,Riemann,centre de symetrie,solve,x=1-x,{1/2},ENSEMBLE_SYMBOLIQUE,{1/2},[],0,0.005186716000025626
+True,P vs NP,contrainte booleenne,solve,x*(x-1)=0,"{0, 1}",ENSEMBLE_SYMBOLIQUE,"{0, 1}",[],0,0.003473256000006586
+True,P vs NP,SAT: XOR de deux bits,exhaustive,x*(x-1)=0; y*(y-1)=0; x+y=1,"[(1, 0), (0, 1)]",EXHAUSTIF_SUR_BORNE,"[(1, 0), (0, 1)]",[],9,0.002092514999958439
+True,Navier-Stokes,"derivee partielle du champ (y,-x,0)",differentiate,y,0,RESULTAT_SYMBOLIQUE,0,[],0,0.00021488999999519365
+True,Navier-Stokes,pression du vortex stationnaire (rho=1),differentiate,(x^2+y^2)/2,x,RESULTAT_SYMBOLIQUE,x,['True'],0,0.0017589380000231358
+True,Yang-Mills,coefficient du commutateur de deux matrices traceless,expand,a*f+b*(-e)-(e*b+f*(-a)),2*a*f - 2*b*e,RESULTAT_SYMBOLIQUE,2*a*f - 2*b*e,[],0,0.0009579530000110026
+True,Yang-Mills,positivite: somme de carres nulle,exhaustive,x^2+y^2=0,"[(0, 0)]",EXHAUSTIF_SUR_BORNE,"[(0, 0)]",[],25,0.0033113889999754065
+True,BSD,"courbe elliptique y²=x³-x, x=0",solve,y^2=0,{0},ENSEMBLE_SYMBOLIQUE,{0},[],0,0.0014824779999571547
+True,BSD,points entiers courbe elliptique,exhaustive,y^2=x^3-x,"[(-1, 0), (0, 0), (1, 0)]",EXHAUSTIF_SUR_BORNE,"[(-1, 0), (0, 0), (1, 0)]",[],49,0.007256831000006514
+True,Hodge,"forme de type (1,1): facteur conjugué",expand,(x+I*y)*(x-I*y),x**2 + y**2,RESULTAT_SYMBOLIQUE,x**2 + y**2,[],0,0.000874132000035388
+True,Hodge,relation lineaire de classes formelles,solve,x+y=3; x-y=1,"{(2, 1)}",SYSTEME_SYMBOLIQUE_CONDITIONS_A_VERIFIER,"{(2, 1)}",[],0,0.10436326500001769
+True,Poincare,sphere S³: section y=z=w=0,solve,x^2=1,"{-1, 1}",ENSEMBLE_SYMBOLIQUE,"{-1, 1}",[],0,0.0026986519999923075
+True,Poincare,points entiers de S³,exhaustive,x^2+y^2+z^2+w^2=1,"[(0, 0, 0, -1), (0, 0, -1, 0), (0, -1, 0, 0), (-1, 0, 0, 0), (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)]",EXHAUSTIF_SUR_BORNE,"[(0, 0, 0, -1), (0, 0, -1, 0), (0, -1, 0, 0), (-1, 0, 0, 0), (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)]",[],81,0.01601697600000307

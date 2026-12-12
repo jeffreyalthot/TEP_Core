@@ -1,0 +1,23 @@
+{
+  "expansions": [
+    {
+      "ABC": 1,
+      "ACB": -1,
+      "BCA": -1,
+      "CBA": 1
+    },
+    {
+      "BCA": 1,
+      "BAC": -1,
+      "CAB": -1,
+      "ACB": 1
+    },
+    {
+      "CAB": 1,
+      "CBA": -1,
+      "ABC": -1,
+      "BAC": 1
+    }
+  ],
+  "remainder": {}
+}

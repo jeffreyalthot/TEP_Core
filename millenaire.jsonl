@@ -1,0 +1,192 @@
+{"event": "debut", "mode": "expand", "expressions": ["(x-a)*(x-(1-a))"], "variables": ["x"], "domaine": "complex"}
+{"event": "fin", "statut": "RESULTAT_SYMBOLIQUE", "resultat": "-a**2 + a + x**2 - x", "restrictions": [], "evaluations": 0, "secondes": 0.022452627999996366}
+{"event": "debut", "mode": "solve", "expressions": ["x=1-x"], "variables": ["x"], "domaine": "real"}
+{"event": "fin", "statut": "ENSEMBLE_SYMBOLIQUE", "resultat": "{1/2}", "restrictions": [], "evaluations": 0, "secondes": 0.005186716000025626}
+{"event": "debut", "mode": "solve", "expressions": ["x*(x-1)=0"], "variables": ["x"], "domaine": "real"}
+{"event": "fin", "statut": "ENSEMBLE_SYMBOLIQUE", "resultat": "{0, 1}", "restrictions": [], "evaluations": 0, "secondes": 0.003473256000006586}
+{"event": "debut", "mode": "exhaustive", "expressions": ["x*(x-1)=0", "y*(y-1)=0", "x+y=1"], "variables": ["x", "y"], "domaine": "real"}
+{"event": "candidat", "index": 0, "valeurs": ["-1", "-1"], "valide": false}
+{"event": "candidat", "index": 1, "valeurs": ["0", "-1"], "valide": false}
+{"event": "candidat", "index": 2, "valeurs": ["1", "-1"], "valide": false}
+{"event": "candidat", "index": 3, "valeurs": ["-1", "0"], "valide": false}
+{"event": "candidat", "index": 4, "valeurs": ["0", "0"], "valide": false}
+{"event": "candidat", "index": 5, "valeurs": ["1", "0"], "valide": true}
+{"event": "candidat", "index": 6, "valeurs": ["-1", "1"], "valide": false}
+{"event": "candidat", "index": 7, "valeurs": ["0", "1"], "valide": true}
+{"event": "candidat", "index": 8, "valeurs": ["1", "1"], "valide": false}
+{"event": "fin", "statut": "EXHAUSTIF_SUR_BORNE", "resultat": "[(1, 0), (0, 1)]", "restrictions": [], "evaluations": 9, "secondes": 0.002092514999958439}
+{"event": "debut", "mode": "differentiate", "expressions": ["y"], "variables": ["x"], "domaine": "real"}
+{"event": "fin", "statut": "RESULTAT_SYMBOLIQUE", "resultat": "0", "restrictions": [], "evaluations": 0, "secondes": 0.00021488999999519365}
+{"event": "debut", "mode": "differentiate", "expressions": ["(x^2+y^2)/2"], "variables": ["x"], "domaine": "real"}
+{"event": "fin", "statut": "RESULTAT_SYMBOLIQUE", "resultat": "x", "restrictions": ["True"], "evaluations": 0, "secondes": 0.0017589380000231358}
+{"event": "debut", "mode": "expand", "expressions": ["a*f+b*(-e)-(e*b+f*(-a))"], "variables": ["x"], "domaine": "real"}
+{"event": "fin", "statut": "RESULTAT_SYMBOLIQUE", "resultat": "2*a*f - 2*b*e", "restrictions": [], "evaluations": 0, "secondes": 0.0009579530000110026}
+{"event": "debut", "mode": "exhaustive", "expressions": ["x^2+y^2=0"], "variables": ["x", "y"], "domaine": "real"}
+{"event": "candidat", "index": 0, "valeurs": ["-2", "-2"], "valide": false}
+{"event": "candidat", "index": 1, "valeurs": ["-1", "-2"], "valide": false}
+{"event": "candidat", "index": 2, "valeurs": ["0", "-2"], "valide": false}
+{"event": "candidat", "index": 3, "valeurs": ["1", "-2"], "valide": false}
+{"event": "candidat", "index": 4, "valeurs": ["2", "-2"], "valide": false}
+{"event": "candidat", "index": 5, "valeurs": ["-2", "-1"], "valide": false}
+{"event": "candidat", "index": 6, "valeurs": ["-1", "-1"], "valide": false}
+{"event": "candidat", "index": 7, "valeurs": ["0", "-1"], "valide": false}
+{"event": "candidat", "index": 8, "valeurs": ["1", "-1"], "valide": false}
+{"event": "candidat", "index": 9, "valeurs": ["2", "-1"], "valide": false}
+{"event": "candidat", "index": 10, "valeurs": ["-2", "0"], "valide": false}
+{"event": "candidat", "index": 11, "valeurs": ["-1", "0"], "valide": false}
+{"event": "candidat", "index": 12, "valeurs": ["0", "0"], "valide": true}
+{"event": "candidat", "index": 13, "valeurs": ["1", "0"], "valide": false}
+{"event": "candidat", "index": 14, "valeurs": ["2", "0"], "valide": false}
+{"event": "candidat", "index": 15, "valeurs": ["-2", "1"], "valide": false}
+{"event": "candidat", "index": 16, "valeurs": ["-1", "1"], "valide": false}
+{"event": "candidat", "index": 17, "valeurs": ["0", "1"], "valide": false}
+{"event": "candidat", "index": 18, "valeurs": ["1", "1"], "valide": false}
+{"event": "candidat", "index": 19, "valeurs": ["2", "1"], "valide": false}
+{"event": "candidat", "index": 20, "valeurs": ["-2", "2"], "valide": false}
+{"event": "candidat", "index": 21, "valeurs": ["-1", "2"], "valide": false}
+{"event": "candidat", "index": 22, "valeurs": ["0", "2"], "valide": false}
+{"event": "candidat", "index": 23, "valeurs": ["1", "2"], "valide": false}
+{"event": "candidat", "index": 24, "valeurs": ["2", "2"], "valide": false}
+{"event": "fin", "statut": "EXHAUSTIF_SUR_BORNE", "resultat": "[(0, 0)]", "restrictions": [], "evaluations": 25, "secondes": 0.0033113889999754065}
+{"event": "debut", "mode": "solve", "expressions": ["y^2=0"], "variables": ["y"], "domaine": "real"}
+{"event": "fin", "statut": "ENSEMBLE_SYMBOLIQUE", "resultat": "{0}", "restrictions": [], "evaluations": 0, "secondes": 0.0014824779999571547}
+{"event": "debut", "mode": "exhaustive", "expressions": ["y^2=x^3-x"], "variables": ["x", "y"], "domaine": "real"}
+{"event": "candidat", "index": 0, "valeurs": ["-3", "-3"], "valide": false}
+{"event": "candidat", "index": 1, "valeurs": ["-2", "-3"], "valide": false}
+{"event": "candidat", "index": 2, "valeurs": ["-1", "-3"], "valide": false}
+{"event": "candidat", "index": 3, "valeurs": ["0", "-3"], "valide": false}
+{"event": "candidat", "index": 4, "valeurs": ["1", "-3"], "valide": false}
+{"event": "candidat", "index": 5, "valeurs": ["2", "-3"], "valide": false}
+{"event": "candidat", "index": 6, "valeurs": ["3", "-3"], "valide": false}
+{"event": "candidat", "index": 7, "valeurs": ["-3", "-2"], "valide": false}
+{"event": "candidat", "index": 8, "valeurs": ["-2", "-2"], "valide": false}
+{"event": "candidat", "index": 9, "valeurs": ["-1", "-2"], "valide": false}
+{"event": "candidat", "index": 10, "valeurs": ["0", "-2"], "valide": false}
+{"event": "candidat", "index": 11, "valeurs": ["1", "-2"], "valide": false}
+{"event": "candidat", "index": 12, "valeurs": ["2", "-2"], "valide": false}
+{"event": "candidat", "index": 13, "valeurs": ["3", "-2"], "valide": false}
+{"event": "candidat", "index": 14, "valeurs": ["-3", "-1"], "valide": false}
+{"event": "candidat", "index": 15, "valeurs": ["-2", "-1"], "valide": false}
+{"event": "candidat", "index": 16, "valeurs": ["-1", "-1"], "valide": false}
+{"event": "candidat", "index": 17, "valeurs": ["0", "-1"], "valide": false}
+{"event": "candidat", "index": 18, "valeurs": ["1", "-1"], "valide": false}
+{"event": "candidat", "index": 19, "valeurs": ["2", "-1"], "valide": false}
+{"event": "candidat", "index": 20, "valeurs": ["3", "-1"], "valide": false}
+{"event": "candidat", "index": 21, "valeurs": ["-3", "0"], "valide": false}
+{"event": "candidat", "index": 22, "valeurs": ["-2", "0"], "valide": false}
+{"event": "candidat", "index": 23, "valeurs": ["-1", "0"], "valide": true}
+{"event": "candidat", "index": 24, "valeurs": ["0", "0"], "valide": true}
+{"event": "candidat", "index": 25, "valeurs": ["1", "0"], "valide": true}
+{"event": "candidat", "index": 26, "valeurs": ["2", "0"], "valide": false}
+{"event": "candidat", "index": 27, "valeurs": ["3", "0"], "valide": false}
+{"event": "candidat", "index": 28, "valeurs": ["-3", "1"], "valide": false}
+{"event": "candidat", "index": 29, "valeurs": ["-2", "1"], "valide": false}
+{"event": "candidat", "index": 30, "valeurs": ["-1", "1"], "valide": false}
+{"event": "candidat", "index": 31, "valeurs": ["0", "1"], "valide": false}
+{"event": "candidat", "index": 32, "valeurs": ["1", "1"], "valide": false}
+{"event": "candidat", "index": 33, "valeurs": ["2", "1"], "valide": false}
+{"event": "candidat", "index": 34, "valeurs": ["3", "1"], "valide": false}
+{"event": "candidat", "index": 35, "valeurs": ["-3", "2"], "valide": false}
+{"event": "candidat", "index": 36, "valeurs": ["-2", "2"], "valide": false}
+{"event": "candidat", "index": 37, "valeurs": ["-1", "2"], "valide": false}
+{"event": "candidat", "index": 38, "valeurs": ["0", "2"], "valide": false}
+{"event": "candidat", "index": 39, "valeurs": ["1", "2"], "valide": false}
+{"event": "candidat", "index": 40, "valeurs": ["2", "2"], "valide": false}
+{"event": "candidat", "index": 41, "valeurs": ["3", "2"], "valide": false}
+{"event": "candidat", "index": 42, "valeurs": ["-3", "3"], "valide": false}
+{"event": "candidat", "index": 43, "valeurs": ["-2", "3"], "valide": false}
+{"event": "candidat", "index": 44, "valeurs": ["-1", "3"], "valide": false}
+{"event": "candidat", "index": 45, "valeurs": ["0", "3"], "valide": false}
+{"event": "candidat", "index": 46, "valeurs": ["1", "3"], "valide": false}
+{"event": "candidat", "index": 47, "valeurs": ["2", "3"], "valide": false}
+{"event": "candidat", "index": 48, "valeurs": ["3", "3"], "valide": false}
+{"event": "fin", "statut": "EXHAUSTIF_SUR_BORNE", "resultat": "[(-1, 0), (0, 0), (1, 0)]", "restrictions": [], "evaluations": 49, "secondes": 0.007256831000006514}
+{"event": "debut", "mode": "expand", "expressions": ["(x+I*y)*(x-I*y)"], "variables": ["x", "y"], "domaine": "real"}
+{"event": "fin", "statut": "RESULTAT_SYMBOLIQUE", "resultat": "x**2 + y**2", "restrictions": [], "evaluations": 0, "secondes": 0.000874132000035388}
+{"event": "debut", "mode": "solve", "expressions": ["x+y=3", "x-y=1"], "variables": ["x", "y"], "domaine": "real"}
+{"event": "fin", "statut": "SYSTEME_SYMBOLIQUE_CONDITIONS_A_VERIFIER", "resultat": "{(2, 1)}", "restrictions": [], "evaluations": 0, "secondes": 0.10436326500001769}
+{"event": "debut", "mode": "solve", "expressions": ["x^2=1"], "variables": ["x"], "domaine": "real"}
+{"event": "fin", "statut": "ENSEMBLE_SYMBOLIQUE", "resultat": "{-1, 1}", "restrictions": [], "evaluations": 0, "secondes": 0.0026986519999923075}
+{"event": "debut", "mode": "exhaustive", "expressions": ["x^2+y^2+z^2+w^2=1"], "variables": ["x", "y", "z", "w"], "domaine": "real"}
+{"event": "candidat", "index": 0, "valeurs": ["-1", "-1", "-1", "-1"], "valide": false}
+{"event": "candidat", "index": 1, "valeurs": ["0", "-1", "-1", "-1"], "valide": false}
+{"event": "candidat", "index": 2, "valeurs": ["1", "-1", "-1", "-1"], "valide": false}
+{"event": "candidat", "index": 3, "valeurs": ["-1", "0", "-1", "-1"], "valide": false}
+{"event": "candidat", "index": 4, "valeurs": ["0", "0", "-1", "-1"], "valide": false}
+{"event": "candidat", "index": 5, "valeurs": ["1", "0", "-1", "-1"], "valide": false}
+{"event": "candidat", "index": 6, "valeurs": ["-1", "1", "-1", "-1"], "valide": false}
+{"event": "candidat", "index": 7, "valeurs": ["0", "1", "-1", "-1"], "valide": false}
+{"event": "candidat", "index": 8, "valeurs": ["1", "1", "-1", "-1"], "valide": false}
+{"event": "candidat", "index": 9, "valeurs": ["-1", "-1", "0", "-1"], "valide": false}
+{"event": "candidat", "index": 10, "valeurs": ["0", "-1", "0", "-1"], "valide": false}
+{"event": "candidat", "index": 11, "valeurs": ["1", "-1", "0", "-1"], "valide": false}
+{"event": "candidat", "index": 12, "valeurs": ["-1", "0", "0", "-1"], "valide": false}
+{"event": "candidat", "index": 13, "valeurs": ["0", "0", "0", "-1"], "valide": true}
+{"event": "candidat", "index": 14, "valeurs": ["1", "0", "0", "-1"], "valide": false}
+{"event": "candidat", "index": 15, "valeurs": ["-1", "1", "0", "-1"], "valide": false}
+{"event": "candidat", "index": 16, "valeurs": ["0", "1", "0", "-1"], "valide": false}
+{"event": "candidat", "index": 17, "valeurs": ["1", "1", "0", "-1"], "valide": false}
+{"event": "candidat", "index": 18, "valeurs": ["-1", "-1", "1", "-1"], "valide": false}
+{"event": "candidat", "index": 19, "valeurs": ["0", "-1", "1", "-1"], "valide": false}
+{"event": "candidat", "index": 20, "valeurs": ["1", "-1", "1", "-1"], "valide": false}
+{"event": "candidat", "index": 21, "valeurs": ["-1", "0", "1", "-1"], "valide": false}
+{"event": "candidat", "index": 22, "valeurs": ["0", "0", "1", "-1"], "valide": false}
+{"event": "candidat", "index": 23, "valeurs": ["1", "0", "1", "-1"], "valide": false}
+{"event": "candidat", "index": 24, "valeurs": ["-1", "1", "1", "-1"], "valide": false}
+{"event": "candidat", "index": 25, "valeurs": ["0", "1", "1", "-1"], "valide": false}
+{"event": "candidat", "index": 26, "valeurs": ["1", "1", "1", "-1"], "valide": false}
+{"event": "candidat", "index": 27, "valeurs": ["-1", "-1", "-1", "0"], "valide": false}
+{"event": "candidat", "index": 28, "valeurs": ["0", "-1", "-1", "0"], "valide": false}
+{"event": "candidat", "index": 29, "valeurs": ["1", "-1", "-1", "0"], "valide": false}
+{"event": "candidat", "index": 30, "valeurs": ["-1", "0", "-1", "0"], "valide": false}
+{"event": "candidat", "index": 31, "valeurs": ["0", "0", "-1", "0"], "valide": true}
+{"event": "candidat", "index": 32, "valeurs": ["1", "0", "-1", "0"], "valide": false}
+{"event": "candidat", "index": 33, "valeurs": ["-1", "1", "-1", "0"], "valide": false}
+{"event": "candidat", "index": 34, "valeurs": ["0", "1", "-1", "0"], "valide": false}
+{"event": "candidat", "index": 35, "valeurs": ["1", "1", "-1", "0"], "valide": false}
+{"event": "candidat", "index": 36, "valeurs": ["-1", "-1", "0", "0"], "valide": false}
+{"event": "candidat", "index": 37, "valeurs": ["0", "-1", "0", "0"], "valide": true}
+{"event": "candidat", "index": 38, "valeurs": ["1", "-1", "0", "0"], "valide": false}
+{"event": "candidat", "index": 39, "valeurs": ["-1", "0", "0", "0"], "valide": true}
+{"event": "candidat", "index": 40, "valeurs": ["0", "0", "0", "0"], "valide": false}
+{"event": "candidat", "index": 41, "valeurs": ["1", "0", "0", "0"], "valide": true}
+{"event": "candidat", "index": 42, "valeurs": ["-1", "1", "0", "0"], "valide": false}
+{"event": "candidat", "index": 43, "valeurs": ["0", "1", "0", "0"], "valide": true}
+{"event": "candidat", "index": 44, "valeurs": ["1", "1", "0", "0"], "valide": false}
+{"event": "candidat", "index": 45, "valeurs": ["-1", "-1", "1", "0"], "valide": false}
+{"event": "candidat", "index": 46, "valeurs": ["0", "-1", "1", "0"], "valide": false}
+{"event": "candidat", "index": 47, "valeurs": ["1", "-1", "1", "0"], "valide": false}
+{"event": "candidat", "index": 48, "valeurs": ["-1", "0", "1", "0"], "valide": false}
+{"event": "candidat", "index": 49, "valeurs": ["0", "0", "1", "0"], "valide": true}
+{"event": "candidat", "index": 50, "valeurs": ["1", "0", "1", "0"], "valide": false}
+{"event": "candidat", "index": 51, "valeurs": ["-1", "1", "1", "0"], "valide": false}
+{"event": "candidat", "index": 52, "valeurs": ["0", "1", "1", "0"], "valide": false}
+{"event": "candidat", "index": 53, "valeurs": ["1", "1", "1", "0"], "valide": false}
+{"event": "candidat", "index": 54, "valeurs": ["-1", "-1", "-1", "1"], "valide": false}
+{"event": "candidat", "index": 55, "valeurs": ["0", "-1", "-1", "1"], "valide": false}
+{"event": "candidat", "index": 56, "valeurs": ["1", "-1", "-1", "1"], "valide": false}
+{"event": "candidat", "index": 57, "valeurs": ["-1", "0", "-1", "1"], "valide": false}
+{"event": "candidat", "index": 58, "valeurs": ["0", "0", "-1", "1"], "valide": false}
+{"event": "candidat", "index": 59, "valeurs": ["1", "0", "-1", "1"], "valide": false}
+{"event": "candidat", "index": 60, "valeurs": ["-1", "1", "-1", "1"], "valide": false}
+{"event": "candidat", "index": 61, "valeurs": ["0", "1", "-1", "1"], "valide": false}
+{"event": "candidat", "index": 62, "valeurs": ["1", "1", "-1", "1"], "valide": false}
+{"event": "candidat", "index": 63, "valeurs": ["-1", "-1", "0", "1"], "valide": false}
+{"event": "candidat", "index": 64, "valeurs": ["0", "-1", "0", "1"], "valide": false}
+{"event": "candidat", "index": 65, "valeurs": ["1", "-1", "0", "1"], "valide": false}
+{"event": "candidat", "index": 66, "valeurs": ["-1", "0", "0", "1"], "valide": false}
+{"event": "candidat", "index": 67, "valeurs": ["0", "0", "0", "1"], "valide": true}
+{"event": "candidat", "index": 68, "valeurs": ["1", "0", "0", "1"], "valide": false}
+{"event": "candidat", "index": 69, "valeurs": ["-1", "1", "0", "1"], "valide": false}
+{"event": "candidat", "index": 70, "valeurs": ["0", "1", "0", "1"], "valide": false}
+{"event": "candidat", "index": 71, "valeurs": ["1", "1", "0", "1"], "valide": false}
+{"event": "candidat", "index": 72, "valeurs": ["-1", "-1", "1", "1"], "valide": false}
+{"event": "candidat", "index": 73, "valeurs": ["0", "-1", "1", "1"], "valide": false}
+{"event": "candidat", "index": 74, "valeurs": ["1", "-1", "1", "1"], "valide": false}
+{"event": "candidat", "index": 75, "valeurs": ["-1", "0", "1", "1"], "valide": false}
+{"event": "candidat", "index": 76, "valeurs": ["0", "0", "1", "1"], "valide": false}
+{"event": "candidat", "index": 77, "valeurs": ["1", "0", "1", "1"], "valide": false}
+{"event": "candidat", "index": 78, "valeurs": ["-1", "1", "1", "1"], "valide": false}
+{"event": "candidat", "index": 79, "valeurs": ["0", "1", "1", "1"], "valide": false}
+{"event": "candidat", "index": 80, "valeurs": ["1", "1", "1", "1"], "valide": false}
+{"event": "fin", "statut": "EXHAUSTIF_SUR_BORNE", "resultat": "[(0, 0, 0, -1), (0, 0, -1, 0), (0, -1, 0, 0), (-1, 0, 0, 0), (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)]", "restrictions": [], "evaluations": 81, "secondes": 0.01601697600000307}

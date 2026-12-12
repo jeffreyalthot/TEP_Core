@@ -1,0 +1,975 @@
+{
+  "Riemann": {
+    "atoms": {
+      "1": "zero in critical strip",
+      "2": "exclusion of off-line zeros",
+      "3": "zero on critical line"
+    },
+    "premises": [
+      [
+        1
+      ],
+      [
+        -1,
+        -2,
+        3
+      ]
+    ],
+    "goal": 3,
+    "open_run": {
+      "status": "NOT_ENTAILED_IN_MODEL",
+      "proof": [
+        {
+          "parents": [
+            1,
+            0
+          ],
+          "pivot": -1,
+          "clause": [
+            -2,
+            3
+          ]
+        },
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "pivot": -3,
+          "clause": [
+            -2,
+            -1
+          ]
+        },
+        {
+          "parents": [
+            3,
+            2
+          ],
+          "pivot": 3,
+          "clause": [
+            -2
+          ]
+        }
+      ],
+      "attempts": 4
+    },
+    "conditional_run": {
+      "status": "PROVED_LOCAL",
+      "proof": [
+        {
+          "parents": [
+            1,
+            0
+          ],
+          "pivot": -1,
+          "clause": [
+            -2,
+            3
+          ]
+        },
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "pivot": 2,
+          "clause": [
+            -1,
+            3
+          ]
+        },
+        {
+          "parents": [
+            3,
+            1
+          ],
+          "pivot": -3,
+          "clause": [
+            -2,
+            -1
+          ]
+        },
+        {
+          "parents": [
+            4,
+            2
+          ],
+          "pivot": -2,
+          "clause": [
+            3
+          ]
+        },
+        {
+          "parents": [
+            4,
+            3
+          ],
+          "pivot": 3,
+          "clause": [
+            -2
+          ]
+        },
+        {
+          "parents": [
+            5,
+            3
+          ],
+          "pivot": 3,
+          "clause": [
+            -1
+          ]
+        },
+        {
+          "parents": [
+            7,
+            3
+          ],
+          "pivot": 3,
+          "clause": []
+        }
+      ],
+      "attempts": 10
+    },
+    "countermodel": {
+      "1": true,
+      "2": false,
+      "3": false
+    },
+    "global_status": "NOT_PROVED_BY_TEP"
+  },
+  "P_vs_NP": {
+    "atoms": {
+      "1": "SAT NP-complete",
+      "2": "uniform polynomial-time SAT algorithm",
+      "3": "P=NP"
+    },
+    "premises": [
+      [
+        1
+      ],
+      [
+        -1,
+        -2,
+        3
+      ]
+    ],
+    "goal": 3,
+    "open_run": {
+      "status": "NOT_ENTAILED_IN_MODEL",
+      "proof": [
+        {
+          "parents": [
+            1,
+            0
+          ],
+          "pivot": -1,
+          "clause": [
+            -2,
+            3
+          ]
+        },
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "pivot": -3,
+          "clause": [
+            -2,
+            -1
+          ]
+        },
+        {
+          "parents": [
+            3,
+            2
+          ],
+          "pivot": 3,
+          "clause": [
+            -2
+          ]
+        }
+      ],
+      "attempts": 4
+    },
+    "conditional_run": {
+      "status": "PROVED_LOCAL",
+      "proof": [
+        {
+          "parents": [
+            1,
+            0
+          ],
+          "pivot": -1,
+          "clause": [
+            -2,
+            3
+          ]
+        },
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "pivot": 2,
+          "clause": [
+            -1,
+            3
+          ]
+        },
+        {
+          "parents": [
+            3,
+            1
+          ],
+          "pivot": -3,
+          "clause": [
+            -2,
+            -1
+          ]
+        },
+        {
+          "parents": [
+            4,
+            3
+          ],
+          "pivot": 3,
+          "clause": [
+            -2
+          ]
+        },
+        {
+          "parents": [
+            4,
+            2
+          ],
+          "pivot": -2,
+          "clause": [
+            3
+          ]
+        },
+        {
+          "parents": [
+            5,
+            3
+          ],
+          "pivot": 3,
+          "clause": [
+            -1
+          ]
+        },
+        {
+          "parents": [
+            7,
+            2
+          ],
+          "pivot": -2,
+          "clause": []
+        }
+      ],
+      "attempts": 10
+    },
+    "countermodel": {
+      "1": true,
+      "2": false,
+      "3": false
+    },
+    "global_status": "NOT_PROVED_BY_TEP"
+  },
+  "Navier_Stokes": {
+    "atoms": {
+      "1": "admissible initial data",
+      "2": "global smooth solution under required conditions",
+      "3": "existence for these data"
+    },
+    "premises": [
+      [
+        1
+      ],
+      [
+        -1,
+        -2,
+        3
+      ]
+    ],
+    "goal": 3,
+    "open_run": {
+      "status": "NOT_ENTAILED_IN_MODEL",
+      "proof": [
+        {
+          "parents": [
+            1,
+            0
+          ],
+          "pivot": -1,
+          "clause": [
+            -2,
+            3
+          ]
+        },
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "pivot": -3,
+          "clause": [
+            -2,
+            -1
+          ]
+        },
+        {
+          "parents": [
+            3,
+            2
+          ],
+          "pivot": 3,
+          "clause": [
+            -2
+          ]
+        }
+      ],
+      "attempts": 4
+    },
+    "conditional_run": {
+      "status": "PROVED_LOCAL",
+      "proof": [
+        {
+          "parents": [
+            1,
+            0
+          ],
+          "pivot": -1,
+          "clause": [
+            -2,
+            3
+          ]
+        },
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "pivot": 2,
+          "clause": [
+            -1,
+            3
+          ]
+        },
+        {
+          "parents": [
+            3,
+            1
+          ],
+          "pivot": -3,
+          "clause": [
+            -2,
+            -1
+          ]
+        },
+        {
+          "parents": [
+            4,
+            3
+          ],
+          "pivot": 3,
+          "clause": [
+            -2
+          ]
+        },
+        {
+          "parents": [
+            4,
+            2
+          ],
+          "pivot": -2,
+          "clause": [
+            3
+          ]
+        },
+        {
+          "parents": [
+            5,
+            3
+          ],
+          "pivot": 3,
+          "clause": [
+            -1
+          ]
+        },
+        {
+          "parents": [
+            7,
+            2
+          ],
+          "pivot": -2,
+          "clause": []
+        }
+      ],
+      "attempts": 10
+    },
+    "countermodel": {
+      "1": true,
+      "2": false,
+      "3": false
+    },
+    "global_status": "NOT_PROVED_BY_TEP"
+  },
+  "Yang_Mills": {
+    "atoms": {
+      "1": "theory satisfying required axioms exists",
+      "2": "strictly positive spectral gap established",
+      "3": "existence and gap"
+    },
+    "premises": [
+      [
+        1
+      ],
+      [
+        -1,
+        -2,
+        3
+      ]
+    ],
+    "goal": 3,
+    "open_run": {
+      "status": "NOT_ENTAILED_IN_MODEL",
+      "proof": [
+        {
+          "parents": [
+            1,
+            0
+          ],
+          "pivot": -1,
+          "clause": [
+            -2,
+            3
+          ]
+        },
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "pivot": -3,
+          "clause": [
+            -2,
+            -1
+          ]
+        },
+        {
+          "parents": [
+            3,
+            2
+          ],
+          "pivot": 3,
+          "clause": [
+            -2
+          ]
+        }
+      ],
+      "attempts": 4
+    },
+    "conditional_run": {
+      "status": "PROVED_LOCAL",
+      "proof": [
+        {
+          "parents": [
+            1,
+            0
+          ],
+          "pivot": -1,
+          "clause": [
+            -2,
+            3
+          ]
+        },
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "pivot": 2,
+          "clause": [
+            -1,
+            3
+          ]
+        },
+        {
+          "parents": [
+            3,
+            1
+          ],
+          "pivot": -3,
+          "clause": [
+            -2,
+            -1
+          ]
+        },
+        {
+          "parents": [
+            4,
+            3
+          ],
+          "pivot": 3,
+          "clause": [
+            -2
+          ]
+        },
+        {
+          "parents": [
+            4,
+            2
+          ],
+          "pivot": -2,
+          "clause": [
+            3
+          ]
+        },
+        {
+          "parents": [
+            5,
+            3
+          ],
+          "pivot": 3,
+          "clause": [
+            -1
+          ]
+        },
+        {
+          "parents": [
+            7,
+            2
+          ],
+          "pivot": -2,
+          "clause": []
+        }
+      ],
+      "attempts": 10
+    },
+    "countermodel": {
+      "1": true,
+      "2": false,
+      "3": false
+    },
+    "global_status": "NOT_PROVED_BY_TEP"
+  },
+  "BSD": {
+    "atoms": {
+      "1": "elliptic curve over Q",
+      "2": "rank equality established",
+      "3": "BSD rank assertion for this curve"
+    },
+    "premises": [
+      [
+        1
+      ],
+      [
+        -1,
+        -2,
+        3
+      ]
+    ],
+    "goal": 3,
+    "open_run": {
+      "status": "NOT_ENTAILED_IN_MODEL",
+      "proof": [
+        {
+          "parents": [
+            1,
+            0
+          ],
+          "pivot": -1,
+          "clause": [
+            -2,
+            3
+          ]
+        },
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "pivot": -3,
+          "clause": [
+            -2,
+            -1
+          ]
+        },
+        {
+          "parents": [
+            3,
+            2
+          ],
+          "pivot": 3,
+          "clause": [
+            -2
+          ]
+        }
+      ],
+      "attempts": 4
+    },
+    "conditional_run": {
+      "status": "PROVED_LOCAL",
+      "proof": [
+        {
+          "parents": [
+            1,
+            0
+          ],
+          "pivot": -1,
+          "clause": [
+            -2,
+            3
+          ]
+        },
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "pivot": 2,
+          "clause": [
+            -1,
+            3
+          ]
+        },
+        {
+          "parents": [
+            3,
+            1
+          ],
+          "pivot": -3,
+          "clause": [
+            -2,
+            -1
+          ]
+        },
+        {
+          "parents": [
+            4,
+            2
+          ],
+          "pivot": -2,
+          "clause": [
+            3
+          ]
+        },
+        {
+          "parents": [
+            4,
+            3
+          ],
+          "pivot": 3,
+          "clause": [
+            -2
+          ]
+        },
+        {
+          "parents": [
+            5,
+            3
+          ],
+          "pivot": 3,
+          "clause": [
+            -1
+          ]
+        },
+        {
+          "parents": [
+            7,
+            3
+          ],
+          "pivot": 3,
+          "clause": []
+        }
+      ],
+      "attempts": 10
+    },
+    "countermodel": {
+      "1": true,
+      "2": false,
+      "3": false
+    },
+    "global_status": "NOT_PROVED_BY_TEP"
+  },
+  "Hodge": {
+    "atoms": {
+      "1": "rational Hodge class",
+      "2": "rational algebraic cycle representation established",
+      "3": "class is algebraic over Q"
+    },
+    "premises": [
+      [
+        1
+      ],
+      [
+        -1,
+        -2,
+        3
+      ]
+    ],
+    "goal": 3,
+    "open_run": {
+      "status": "NOT_ENTAILED_IN_MODEL",
+      "proof": [
+        {
+          "parents": [
+            1,
+            0
+          ],
+          "pivot": -1,
+          "clause": [
+            -2,
+            3
+          ]
+        },
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "pivot": -3,
+          "clause": [
+            -2,
+            -1
+          ]
+        },
+        {
+          "parents": [
+            3,
+            2
+          ],
+          "pivot": 3,
+          "clause": [
+            -2
+          ]
+        }
+      ],
+      "attempts": 4
+    },
+    "conditional_run": {
+      "status": "PROVED_LOCAL",
+      "proof": [
+        {
+          "parents": [
+            1,
+            0
+          ],
+          "pivot": -1,
+          "clause": [
+            -2,
+            3
+          ]
+        },
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "pivot": 2,
+          "clause": [
+            -1,
+            3
+          ]
+        },
+        {
+          "parents": [
+            3,
+            1
+          ],
+          "pivot": -3,
+          "clause": [
+            -2,
+            -1
+          ]
+        },
+        {
+          "parents": [
+            4,
+            3
+          ],
+          "pivot": 3,
+          "clause": [
+            -2
+          ]
+        },
+        {
+          "parents": [
+            4,
+            2
+          ],
+          "pivot": -2,
+          "clause": [
+            3
+          ]
+        },
+        {
+          "parents": [
+            5,
+            3
+          ],
+          "pivot": 3,
+          "clause": [
+            -1
+          ]
+        },
+        {
+          "parents": [
+            7,
+            2
+          ],
+          "pivot": -2,
+          "clause": []
+        }
+      ],
+      "attempts": 10
+    },
+    "countermodel": {
+      "1": true,
+      "2": false,
+      "3": false
+    },
+    "global_status": "NOT_PROVED_BY_TEP"
+  },
+  "Poincare": {
+    "atoms": {
+      "1": "closed simply connected 3-manifold",
+      "2": "homeomorphism to S3 constructed",
+      "3": "Poincare assertion for this manifold"
+    },
+    "premises": [
+      [
+        1
+      ],
+      [
+        -1,
+        -2,
+        3
+      ]
+    ],
+    "goal": 3,
+    "open_run": {
+      "status": "NOT_ENTAILED_IN_MODEL",
+      "proof": [
+        {
+          "parents": [
+            1,
+            0
+          ],
+          "pivot": -1,
+          "clause": [
+            -2,
+            3
+          ]
+        },
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "pivot": -3,
+          "clause": [
+            -2,
+            -1
+          ]
+        },
+        {
+          "parents": [
+            3,
+            2
+          ],
+          "pivot": 3,
+          "clause": [
+            -2
+          ]
+        }
+      ],
+      "attempts": 4
+    },
+    "conditional_run": {
+      "status": "PROVED_LOCAL",
+      "proof": [
+        {
+          "parents": [
+            1,
+            0
+          ],
+          "pivot": -1,
+          "clause": [
+            -2,
+            3
+          ]
+        },
+        {
+          "parents": [
+            2,
+            1
+          ],
+          "pivot": 2,
+          "clause": [
+            -1,
+            3
+          ]
+        },
+        {
+          "parents": [
+            3,
+            1
+          ],
+          "pivot": -3,
+          "clause": [
+            -2,
+            -1
+          ]
+        },
+        {
+          "parents": [
+            4,
+            2
+          ],
+          "pivot": -2,
+          "clause": [
+            3
+          ]
+        },
+        {
+          "parents": [
+            4,
+            3
+          ],
+          "pivot": 3,
+          "clause": [
+            -2
+          ]
+        },
+        {
+          "parents": [
+            5,
+            3
+          ],
+          "pivot": 3,
+          "clause": [
+            -1
+          ]
+        },
+        {
+          "parents": [
+            7,
+            3
+          ],
+          "pivot": 3,
+          "clause": []
+        }
+      ],
+      "attempts": 10
+    },
+    "countermodel": {
+      "1": true,
+      "2": false,
+      "3": false
+    },
+    "global_status": "NOT_PROVED_BY_TEP"
+  }
+}

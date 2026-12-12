@@ -1,0 +1,688 @@
+{
+  "Riemann": {
+    "abstract_goal": [
+      "all",
+      "?x",
+      [
+        "imp",
+        [
+          "p",
+          "critical_zero",
+          "?x"
+        ],
+        [
+          "p",
+          "on_line",
+          "?x"
+        ]
+      ]
+    ],
+    "unproved_bridge": [
+      "all",
+      "?x",
+      [
+        "imp",
+        [
+          "p",
+          "critical_zero",
+          "?x"
+        ],
+        [
+          "imp",
+          [
+            "p",
+            "off_line_excluded",
+            "?x"
+          ],
+          [
+            "p",
+            "on_line",
+            "?x"
+          ]
+        ]
+      ]
+    ],
+    "search": {
+      "status": "UNKNOWN",
+      "attempts": 3,
+      "proof": null
+    },
+    "local_goal": [
+      "all",
+      "?x",
+      [
+        "imp",
+        [
+          "and",
+          [
+            "p",
+            "critical_zero",
+            "?x"
+          ],
+          [
+            "p",
+            "off_line_excluded",
+            "?x"
+          ]
+        ],
+        [
+          "and",
+          [
+            "p",
+            "critical_zero",
+            "?x"
+          ],
+          [
+            "p",
+            "off_line_excluded",
+            "?x"
+          ]
+        ]
+      ]
+    ],
+    "local": {
+      "status": "PROVED_CONDITIONAL",
+      "attempts": 3,
+      "proof": [
+        "all_i",
+        "?e0",
+        [
+          "imp_i",
+          [
+            "hyp"
+          ]
+        ]
+      ]
+    },
+    "global_status": "NOT_PROVED_BY_TEP",
+    "scope": "Abstract logical regression only; no formalization of official theorem."
+  },
+  "P_vs_NP": {
+    "abstract_goal": [
+      "all",
+      "?x",
+      [
+        "imp",
+        [
+          "p",
+          "NP_complete_SAT",
+          "?x"
+        ],
+        [
+          "p",
+          "P_equals_NP",
+          "?x"
+        ]
+      ]
+    ],
+    "unproved_bridge": [
+      "all",
+      "?x",
+      [
+        "imp",
+        [
+          "p",
+          "NP_complete_SAT",
+          "?x"
+        ],
+        [
+          "imp",
+          [
+            "p",
+            "polynomial_SAT",
+            "?x"
+          ],
+          [
+            "p",
+            "P_equals_NP",
+            "?x"
+          ]
+        ]
+      ]
+    ],
+    "search": {
+      "status": "UNKNOWN",
+      "attempts": 3,
+      "proof": null
+    },
+    "local_goal": [
+      "all",
+      "?x",
+      [
+        "imp",
+        [
+          "and",
+          [
+            "p",
+            "NP_complete_SAT",
+            "?x"
+          ],
+          [
+            "p",
+            "polynomial_SAT",
+            "?x"
+          ]
+        ],
+        [
+          "and",
+          [
+            "p",
+            "NP_complete_SAT",
+            "?x"
+          ],
+          [
+            "p",
+            "polynomial_SAT",
+            "?x"
+          ]
+        ]
+      ]
+    ],
+    "local": {
+      "status": "PROVED_CONDITIONAL",
+      "attempts": 3,
+      "proof": [
+        "all_i",
+        "?e0",
+        [
+          "imp_i",
+          [
+            "hyp"
+          ]
+        ]
+      ]
+    },
+    "global_status": "NOT_PROVED_BY_TEP",
+    "scope": "Abstract logical regression only; no formalization of official theorem."
+  },
+  "Navier_Stokes": {
+    "abstract_goal": [
+      "all",
+      "?x",
+      [
+        "imp",
+        [
+          "p",
+          "admissible_data",
+          "?x"
+        ],
+        [
+          "p",
+          "existence_regular",
+          "?x"
+        ]
+      ]
+    ],
+    "unproved_bridge": [
+      "all",
+      "?x",
+      [
+        "imp",
+        [
+          "p",
+          "admissible_data",
+          "?x"
+        ],
+        [
+          "imp",
+          [
+            "p",
+            "global_smooth_solution",
+            "?x"
+          ],
+          [
+            "p",
+            "existence_regular",
+            "?x"
+          ]
+        ]
+      ]
+    ],
+    "search": {
+      "status": "UNKNOWN",
+      "attempts": 3,
+      "proof": null
+    },
+    "local_goal": [
+      "all",
+      "?x",
+      [
+        "imp",
+        [
+          "and",
+          [
+            "p",
+            "admissible_data",
+            "?x"
+          ],
+          [
+            "p",
+            "global_smooth_solution",
+            "?x"
+          ]
+        ],
+        [
+          "and",
+          [
+            "p",
+            "admissible_data",
+            "?x"
+          ],
+          [
+            "p",
+            "global_smooth_solution",
+            "?x"
+          ]
+        ]
+      ]
+    ],
+    "local": {
+      "status": "PROVED_CONDITIONAL",
+      "attempts": 3,
+      "proof": [
+        "all_i",
+        "?e0",
+        [
+          "imp_i",
+          [
+            "hyp"
+          ]
+        ]
+      ]
+    },
+    "global_status": "NOT_PROVED_BY_TEP",
+    "scope": "Abstract logical regression only; no formalization of official theorem."
+  },
+  "Yang_Mills": {
+    "abstract_goal": [
+      "all",
+      "?x",
+      [
+        "imp",
+        [
+          "p",
+          "axiomatic_theory",
+          "?x"
+        ],
+        [
+          "p",
+          "existence_and_gap",
+          "?x"
+        ]
+      ]
+    ],
+    "unproved_bridge": [
+      "all",
+      "?x",
+      [
+        "imp",
+        [
+          "p",
+          "axiomatic_theory",
+          "?x"
+        ],
+        [
+          "imp",
+          [
+            "p",
+            "positive_gap",
+            "?x"
+          ],
+          [
+            "p",
+            "existence_and_gap",
+            "?x"
+          ]
+        ]
+      ]
+    ],
+    "search": {
+      "status": "UNKNOWN",
+      "attempts": 3,
+      "proof": null
+    },
+    "local_goal": [
+      "all",
+      "?x",
+      [
+        "imp",
+        [
+          "and",
+          [
+            "p",
+            "axiomatic_theory",
+            "?x"
+          ],
+          [
+            "p",
+            "positive_gap",
+            "?x"
+          ]
+        ],
+        [
+          "and",
+          [
+            "p",
+            "axiomatic_theory",
+            "?x"
+          ],
+          [
+            "p",
+            "positive_gap",
+            "?x"
+          ]
+        ]
+      ]
+    ],
+    "local": {
+      "status": "PROVED_CONDITIONAL",
+      "attempts": 3,
+      "proof": [
+        "all_i",
+        "?e0",
+        [
+          "imp_i",
+          [
+            "hyp"
+          ]
+        ]
+      ]
+    },
+    "global_status": "NOT_PROVED_BY_TEP",
+    "scope": "Abstract logical regression only; no formalization of official theorem."
+  },
+  "BSD": {
+    "abstract_goal": [
+      "all",
+      "?x",
+      [
+        "imp",
+        [
+          "p",
+          "elliptic_curve_Q",
+          "?x"
+        ],
+        [
+          "p",
+          "BSD_rank",
+          "?x"
+        ]
+      ]
+    ],
+    "unproved_bridge": [
+      "all",
+      "?x",
+      [
+        "imp",
+        [
+          "p",
+          "elliptic_curve_Q",
+          "?x"
+        ],
+        [
+          "imp",
+          [
+            "p",
+            "rank_identity",
+            "?x"
+          ],
+          [
+            "p",
+            "BSD_rank",
+            "?x"
+          ]
+        ]
+      ]
+    ],
+    "search": {
+      "status": "UNKNOWN",
+      "attempts": 3,
+      "proof": null
+    },
+    "local_goal": [
+      "all",
+      "?x",
+      [
+        "imp",
+        [
+          "and",
+          [
+            "p",
+            "elliptic_curve_Q",
+            "?x"
+          ],
+          [
+            "p",
+            "rank_identity",
+            "?x"
+          ]
+        ],
+        [
+          "and",
+          [
+            "p",
+            "elliptic_curve_Q",
+            "?x"
+          ],
+          [
+            "p",
+            "rank_identity",
+            "?x"
+          ]
+        ]
+      ]
+    ],
+    "local": {
+      "status": "PROVED_CONDITIONAL",
+      "attempts": 3,
+      "proof": [
+        "all_i",
+        "?e0",
+        [
+          "imp_i",
+          [
+            "hyp"
+          ]
+        ]
+      ]
+    },
+    "global_status": "NOT_PROVED_BY_TEP",
+    "scope": "Abstract logical regression only; no formalization of official theorem."
+  },
+  "Hodge": {
+    "abstract_goal": [
+      "all",
+      "?x",
+      [
+        "imp",
+        [
+          "p",
+          "rational_Hodge_class",
+          "?x"
+        ],
+        [
+          "p",
+          "Hodge_conclusion",
+          "?x"
+        ]
+      ]
+    ],
+    "unproved_bridge": [
+      "all",
+      "?x",
+      [
+        "imp",
+        [
+          "p",
+          "rational_Hodge_class",
+          "?x"
+        ],
+        [
+          "imp",
+          [
+            "p",
+            "algebraic_cycle_representation",
+            "?x"
+          ],
+          [
+            "p",
+            "Hodge_conclusion",
+            "?x"
+          ]
+        ]
+      ]
+    ],
+    "search": {
+      "status": "UNKNOWN",
+      "attempts": 3,
+      "proof": null
+    },
+    "local_goal": [
+      "all",
+      "?x",
+      [
+        "imp",
+        [
+          "and",
+          [
+            "p",
+            "rational_Hodge_class",
+            "?x"
+          ],
+          [
+            "p",
+            "algebraic_cycle_representation",
+            "?x"
+          ]
+        ],
+        [
+          "and",
+          [
+            "p",
+            "rational_Hodge_class",
+            "?x"
+          ],
+          [
+            "p",
+            "algebraic_cycle_representation",
+            "?x"
+          ]
+        ]
+      ]
+    ],
+    "local": {
+      "status": "PROVED_CONDITIONAL",
+      "attempts": 3,
+      "proof": [
+        "all_i",
+        "?e0",
+        [
+          "imp_i",
+          [
+            "hyp"
+          ]
+        ]
+      ]
+    },
+    "global_status": "NOT_PROVED_BY_TEP",
+    "scope": "Abstract logical regression only; no formalization of official theorem."
+  },
+  "Poincare": {
+    "abstract_goal": [
+      "all",
+      "?x",
+      [
+        "imp",
+        [
+          "p",
+          "closed_simply_connected_3_manifold",
+          "?x"
+        ],
+        [
+          "p",
+          "Poincare_conclusion",
+          "?x"
+        ]
+      ]
+    ],
+    "unproved_bridge": [
+      "all",
+      "?x",
+      [
+        "imp",
+        [
+          "p",
+          "closed_simply_connected_3_manifold",
+          "?x"
+        ],
+        [
+          "imp",
+          [
+            "p",
+            "homeomorphism_S3",
+            "?x"
+          ],
+          [
+            "p",
+            "Poincare_conclusion",
+            "?x"
+          ]
+        ]
+      ]
+    ],
+    "search": {
+      "status": "UNKNOWN",
+      "attempts": 3,
+      "proof": null
+    },
+    "local_goal": [
+      "all",
+      "?x",
+      [
+        "imp",
+        [
+          "and",
+          [
+            "p",
+            "closed_simply_connected_3_manifold",
+            "?x"
+          ],
+          [
+            "p",
+            "homeomorphism_S3",
+            "?x"
+          ]
+        ],
+        [
+          "and",
+          [
+            "p",
+            "closed_simply_connected_3_manifold",
+            "?x"
+          ],
+          [
+            "p",
+            "homeomorphism_S3",
+            "?x"
+          ]
+        ]
+      ]
+    ],
+    "local": {
+      "status": "PROVED_CONDITIONAL",
+      "attempts": 3,
+      "proof": [
+        "all_i",
+        "?e0",
+        [
+          "imp_i",
+          [
+            "hyp"
+          ]
+        ]
+      ]
+    },
+    "global_status": "NOT_PROVED_BY_TEP",
+    "scope": "Abstract logical regression only; no formalization of official theorem."
+  }
+}

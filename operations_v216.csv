@@ -1,0 +1,36 @@
+﻿probleme,operation,etat,module
+Riemann,arithmetic and complex intervals,E,tep_complex.py
+Riemann,eta continuation and functional symmetry,P,tep_zero_band.py
+Riemann,certified zero counting via argument principle,M,
+Riemann,uniform estimates at arbitrary height,M,
+Riemann,exclude off-line zeros at all heights,M,
+P_NP,Boolean constraints and finite witnesses,E,tep_complexity.py
+P_NP,SAT encoding and exhaustive solving,P,tep_research_matrix.py
+P_NP,formal machine and input-size model,M,
+P_NP,general polynomial algorithm or superpolynomial lower bound,M,
+P_NP,proof for all input lengths,M,
+Navier_Stokes,Fourier convolution and Leray projection,E,tep_nonlinear.py
+Navier_Stokes,energy and finite Sobolev norms,E,tep_functional.py
+Navier_Stokes,local existence and continuation formalization,M,
+Navier_Stokes,uniform nonlinear estimates independent of cutoff,M,
+Navier_Stokes,global regularity or admissible breakdown,M,
+Yang_Mills,classical curvature and Bianchi,E,tep_gauge.py
+Yang_Mills,finite positive operator models,P,tep_research_matrix.py
+Yang_Mills,quantum gauge measures and positivity,M,
+Yang_Mills,renormalized continuum construction,M,
+Yang_Mills,nontrivial theory and uniform physical mass gap,M,
+BSD,elliptic group and finite fields,E,tep_elliptic.py
+BSD,torsion bounds and rank lower bounds,P,tep_obligations.py
+BSD,descent and certified rank upper bounds,M,
+BSD,L-function continuation and exact order of vanishing,M,
+BSD,general rank equality and full leading-term formulation,M,
+Hodge,polynomial ideals and rational linear algebra,E,tep_geometry.py
+Hodge,finite harmonic cohomology,P,tep_hodge_discrete.py
+Hodge,smooth projective complex varieties and Hodge filtration,M,
+Hodge,cycle class map and algebraic cycle search,M,
+Hodge,surjectivity onto rational Hodge classes in every codimension,M,
+Poincare,simplicial complexes and homology,E,tep_topology.py
+Poincare,fundamental group certificates,P,tep_homology_integer.py
+Poincare,certified stellar subdivision recognition,P,tep_research_matrix.py
+Poincare,Ricci flow with surgery and extinction,M,
+Poincare,general proof of sphere recognition from simple connectivity,M,
