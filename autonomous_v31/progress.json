@@ -1,0 +1,1103 @@
+{
+  "fingerprint": "8b11b239d3e78a44843bd19fe92c2beef060399258807966e628f396c668c070",
+  "degree": 2,
+  "cursor": 5,
+  "certificates": {
+    "Poincare": {
+      "variables": [
+        "x",
+        "y",
+        "z",
+        "w"
+      ],
+      "premises": [
+        [
+          [
+            [
+              2,
+              0,
+              0,
+              0
+            ],
+            "1"
+          ],
+          [
+            [
+              0,
+              2,
+              0,
+              0
+            ],
+            "1"
+          ],
+          [
+            [
+              0,
+              0,
+              2,
+              0
+            ],
+            "1"
+          ],
+          [
+            [
+              0,
+              0,
+              0,
+              2
+            ],
+            "1"
+          ],
+          [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            "-1"
+          ]
+        ]
+      ],
+      "target": [
+        [
+          [
+            2,
+            0,
+            0,
+            0
+          ],
+          "1"
+        ],
+        [
+          [
+            0,
+            2,
+            0,
+            0
+          ],
+          "1"
+        ],
+        [
+          [
+            0,
+            0,
+            2,
+            0
+          ],
+          "1"
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          "1"
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          "-1"
+        ]
+      ],
+      "multipliers": [
+        [
+          [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            "1"
+          ]
+        ]
+      ],
+      "degree": 0
+    },
+    "P_NP": {
+      "variables": [
+        "x",
+        "y"
+      ],
+      "premises": [
+        [
+          [
+            [
+              2,
+              0
+            ],
+            "1"
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            "-1"
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              2
+            ],
+            "1"
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            "-1"
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              0
+            ],
+            "1"
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            "1"
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            "-1"
+          ]
+        ]
+      ],
+      "target": [
+        [
+          [
+            1,
+            1
+          ],
+          "1"
+        ]
+      ],
+      "multipliers": [
+        [],
+        [
+          [
+            [
+              0,
+              0
+            ],
+            "-1"
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1
+            ],
+            "1"
+          ]
+        ]
+      ],
+      "degree": 1
+    },
+    "Navier_Stokes": {
+      "variables": [
+        "x",
+        "y",
+        "a",
+        "b"
+      ],
+      "premises": [
+        [
+          [
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            "-1"
+          ],
+          [
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            "1"
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            "1"
+          ],
+          [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            "1"
+          ]
+        ]
+      ],
+      "target": [
+        [
+          [
+            2,
+            0,
+            0,
+            0
+          ],
+          "-1"
+        ],
+        [
+          [
+            0,
+            2,
+            0,
+            0
+          ],
+          "-1"
+        ],
+        [
+          [
+            0,
+            0,
+            2,
+            0
+          ],
+          "1"
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            2
+          ],
+          "1"
+        ]
+      ],
+      "multipliers": [
+        [
+          [
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            "1"
+          ],
+          [
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            "1"
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            "-1"
+          ],
+          [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            "1"
+          ]
+        ]
+      ],
+      "degree": 1
+    },
+    "Yang_Mills": {
+      "variables": [
+        "a",
+        "b",
+        "x",
+        "y"
+      ],
+      "premises": [
+        [
+          [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            "1"
+          ],
+          [
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            "-1"
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            "1"
+          ],
+          [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            "-1"
+          ]
+        ]
+      ],
+      "target": [
+        [
+          [
+            1,
+            1,
+            0,
+            0
+          ],
+          "1"
+        ],
+        [
+          [
+            0,
+            0,
+            1,
+            1
+          ],
+          "-1"
+        ]
+      ],
+      "multipliers": [
+        [
+          [
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            "1"
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            "1"
+          ]
+        ]
+      ],
+      "degree": 1
+    },
+    "Hodge": {
+      "variables": [
+        "x",
+        "y"
+      ],
+      "premises": [
+        [
+          [
+            [
+              1,
+              0
+            ],
+            "1"
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            "-1"
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              2
+            ],
+            "1"
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            "-1"
+          ]
+        ]
+      ],
+      "target": [
+        [
+          [
+            2,
+            0
+          ],
+          "1"
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          "-1"
+        ]
+      ],
+      "multipliers": [
+        [
+          [
+            [
+              1,
+              0
+            ],
+            "1"
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            "1"
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              0
+            ],
+            "1"
+          ]
+        ]
+      ],
+      "degree": 1
+    },
+    "BSD": {
+      "variables": [
+        "x",
+        "y",
+        "a",
+        "b",
+        "m",
+        "X",
+        "Y"
+      ],
+      "premises": [
+        [
+          [
+            [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "-1"
+          ],
+          [
+            [
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "-1"
+          ],
+          [
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "1"
+          ],
+          [
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "-1"
+          ]
+        ],
+        [
+          [
+            [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "-3"
+          ],
+          [
+            [
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "2"
+          ],
+          [
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "-1"
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "2"
+          ],
+          [
+            [
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            "-1"
+          ],
+          [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "1"
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "-1"
+          ],
+          [
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "1"
+          ],
+          [
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0
+            ],
+            "1"
+          ],
+          [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "1"
+          ]
+        ]
+      ],
+      "target": [
+        [
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "-1"
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "-1"
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0
+          ],
+          "-1"
+        ],
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          "1"
+        ]
+      ],
+      "multipliers": [
+        [
+          [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "1"
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "-1/3"
+          ],
+          [
+            [
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            "-1/3"
+          ],
+          [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "4/3"
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "2"
+          ],
+          [
+            [
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "-2/3"
+          ],
+          [
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "1/3"
+          ],
+          [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            "-1"
+          ]
+        ],
+        [
+          [
+            [
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "1"
+          ],
+          [
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "-1"
+          ],
+          [
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0
+            ],
+            "-1"
+          ],
+          [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "1"
+          ]
+        ]
+      ],
+      "degree": 2
+    }
+  },
+  "events": [
+    {
+      "problem": "Riemann",
+      "degree": 0,
+      "status": "OUTSIDE_IDEAL",
+      "residual": "1 - 2*y",
+      "columns": 0,
+      "seconds": 0.002458136999848648
+    },
+    {
+      "problem": "P_NP",
+      "degree": 0,
+      "status": "RETRY_HIGHER_DEGREE",
+      "residual": "0",
+      "columns": 3,
+      "seconds": 0.0021727670000473154
+    },
+    {
+      "problem": "Navier_Stokes",
+      "degree": 0,
+      "status": "RETRY_HIGHER_DEGREE",
+      "residual": "0",
+      "columns": 2,
+      "seconds": 0.005812243000036688
+    },
+    {
+      "problem": "Yang_Mills",
+      "degree": 0,
+      "status": "RETRY_HIGHER_DEGREE",
+      "residual": "0",
+      "columns": 2,
+      "seconds": 0.0016613329999017878
+    },
+    {
+      "problem": "BSD",
+      "degree": 0,
+      "status": "RETRY_HIGHER_DEGREE",
+      "residual": "0",
+      "columns": 4,
+      "seconds": 0.004869259999395581
+    },
+    {
+      "problem": "Hodge",
+      "degree": 0,
+      "status": "RETRY_HIGHER_DEGREE",
+      "residual": "0",
+      "columns": 2,
+      "seconds": 0.0012920539993501734
+    },
+    {
+      "problem": "Poincare",
+      "degree": 0,
+      "status": "LOCAL_CERTIFIED",
+      "residual": "0",
+      "columns": 1,
+      "seconds": 0.002453123000123014
+    },
+    {
+      "problem": "Riemann",
+      "degree": 1,
+      "status": "OUTSIDE_IDEAL",
+      "residual": "1 - 2*y",
+      "columns": 0,
+      "seconds": 0.0008057570003074943
+    },
+    {
+      "problem": "P_NP",
+      "degree": 1,
+      "status": "LOCAL_CERTIFIED",
+      "residual": "0",
+      "columns": 9,
+      "seconds": 0.003666012000394403
+    },
+    {
+      "problem": "Navier_Stokes",
+      "degree": 1,
+      "status": "LOCAL_CERTIFIED",
+      "residual": "0",
+      "columns": 10,
+      "seconds": 0.003908577999936824
+    },
+    {
+      "problem": "Yang_Mills",
+      "degree": 1,
+      "status": "LOCAL_CERTIFIED",
+      "residual": "0",
+      "columns": 10,
+      "seconds": 0.003166956000313803
+    },
+    {
+      "problem": "BSD",
+      "degree": 1,
+      "status": "RETRY_HIGHER_DEGREE",
+      "residual": "0",
+      "columns": 32,
+      "seconds": 0.008823711999866646
+    },
+    {
+      "problem": "Hodge",
+      "degree": 1,
+      "status": "LOCAL_CERTIFIED",
+      "residual": "0",
+      "columns": 6,
+      "seconds": 0.0026338380002925987
+    },
+    {
+      "problem": "Poincare",
+      "degree": 1,
+      "status": "LOCAL_CERTIFIED",
+      "residual": "0",
+      "columns": 0,
+      "seconds": 0.00026767899998958455
+    },
+    {
+      "problem": "Riemann",
+      "degree": 2,
+      "status": "OUTSIDE_IDEAL",
+      "residual": "1 - 2*y",
+      "columns": 0,
+      "seconds": 0.0008813610002107453
+    },
+    {
+      "problem": "P_NP",
+      "degree": 2,
+      "status": "LOCAL_CERTIFIED",
+      "residual": "0",
+      "columns": 0,
+      "seconds": 6.849995770608075e-07
+    },
+    {
+      "problem": "Navier_Stokes",
+      "degree": 2,
+      "status": "LOCAL_CERTIFIED",
+      "residual": "0",
+      "columns": 0,
+      "seconds": 2.453500019328203e-05
+    },
+    {
+      "problem": "Yang_Mills",
+      "degree": 2,
+      "status": "LOCAL_CERTIFIED",
+      "residual": "0",
+      "columns": 0,
+      "seconds": 5.470001269713975e-07
+    },
+    {
+      "problem": "BSD",
+      "degree": 2,
+      "status": "LOCAL_CERTIFIED",
+      "residual": "0",
+      "columns": 144,
+      "seconds": 0.0404618920001667
+    }
+  ],
+  "strategies": {
+    "Riemann": {
+      "action": "REQUIRE_NEW_JUSTIFIED_PREMISES",
+      "residual": "1 - 2*y"
+    },
+    "P_NP": {
+      "action": "INCREASE_DEGREE",
+      "next_degree": 1
+    },
+    "Navier_Stokes": {
+      "action": "INCREASE_DEGREE",
+      "next_degree": 1
+    },
+    "Yang_Mills": {
+      "action": "INCREASE_DEGREE",
+      "next_degree": 1
+    },
+    "BSD": {
+      "action": "INCREASE_DEGREE",
+      "next_degree": 2
+    },
+    "Hodge": {
+      "action": "INCREASE_DEGREE",
+      "next_degree": 1
+    }
+  }
+}

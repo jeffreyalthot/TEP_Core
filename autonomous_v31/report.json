@@ -1,0 +1,33 @@
+{
+  "local_certificates": 6,
+  "integral_proofs": 0,
+  "events": 19,
+  "degree": 2,
+  "strategies": {
+    "Riemann": {
+      "action": "REQUIRE_NEW_JUSTIFIED_PREMISES",
+      "residual": "1 - 2*y"
+    },
+    "P_NP": {
+      "action": "INCREASE_DEGREE",
+      "next_degree": 1
+    },
+    "Navier_Stokes": {
+      "action": "INCREASE_DEGREE",
+      "next_degree": 1
+    },
+    "Yang_Mills": {
+      "action": "INCREASE_DEGREE",
+      "next_degree": 1
+    },
+    "BSD": {
+      "action": "INCREASE_DEGREE",
+      "next_degree": 2
+    },
+    "Hodge": {
+      "action": "INCREASE_DEGREE",
+      "next_degree": 1
+    }
+  },
+  "scope": "fixed polynomial models only"
+}

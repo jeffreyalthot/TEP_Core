@@ -1,0 +1,105 @@
+{
+  "objective": "7/7",
+  "integral_proofs": 0,
+  "new_attempts": 4,
+  "total_attempts": 45,
+  "certificates": 30,
+  "problems": {
+    "Riemann": {
+      "scope": "local polynomial model only",
+      "target": "2*x - 1",
+      "normal_form": "1 - 2*y",
+      "missing": [
+        {
+          "kind": "NONZERO_NORMAL_FORM",
+          "expression": "1 - 2*y",
+          "meaning": "target not in ideal of supplied premises; no new premise may be assumed"
+        },
+        {
+          "kind": "FULL_STATEMENT_NOT_FORMALIZED",
+          "meaning": "local polynomial model is not the official quantified theorem"
+        }
+      ],
+      "full_statement": "NOT_PROVED",
+      "local_target_verified": false
+    },
+    "P_NP": {
+      "scope": "local polynomial model only",
+      "target": "x*y",
+      "normal_form": "0",
+      "missing": [
+        {
+          "kind": "FULL_STATEMENT_NOT_FORMALIZED",
+          "meaning": "local polynomial model is not the official quantified theorem"
+        }
+      ],
+      "full_statement": "NOT_PROVED",
+      "local_target_verified": true
+    },
+    "Navier_Stokes": {
+      "scope": "local polynomial model only",
+      "target": "a**2 + b**2 - x**2 - y**2",
+      "normal_form": "0",
+      "missing": [
+        {
+          "kind": "FULL_STATEMENT_NOT_FORMALIZED",
+          "meaning": "local polynomial model is not the official quantified theorem"
+        }
+      ],
+      "full_statement": "NOT_PROVED",
+      "local_target_verified": true
+    },
+    "Yang_Mills": {
+      "scope": "local polynomial model only",
+      "target": "a*b - x*y",
+      "normal_form": "0",
+      "missing": [
+        {
+          "kind": "FULL_STATEMENT_NOT_FORMALIZED",
+          "meaning": "local polynomial model is not the official quantified theorem"
+        }
+      ],
+      "full_statement": "NOT_PROVED",
+      "local_target_verified": true
+    },
+    "BSD": {
+      "scope": "local polynomial model only",
+      "target": "-X**3 - X*a + Y**2 - b",
+      "normal_form": "0",
+      "missing": [
+        {
+          "kind": "FULL_STATEMENT_NOT_FORMALIZED",
+          "meaning": "local polynomial model is not the official quantified theorem"
+        }
+      ],
+      "full_statement": "NOT_PROVED",
+      "local_target_verified": true
+    },
+    "Hodge": {
+      "scope": "local polynomial model only",
+      "target": "x**2 - 1",
+      "normal_form": "0",
+      "missing": [
+        {
+          "kind": "FULL_STATEMENT_NOT_FORMALIZED",
+          "meaning": "local polynomial model is not the official quantified theorem"
+        }
+      ],
+      "full_statement": "NOT_PROVED",
+      "local_target_verified": true
+    },
+    "Poincare": {
+      "scope": "local polynomial model only",
+      "target": "w**2 + x**2 + y**2 + z**2 - 1",
+      "normal_form": "0",
+      "missing": [
+        {
+          "kind": "FULL_STATEMENT_NOT_FORMALIZED",
+          "meaning": "local polynomial model is not the official quantified theorem"
+        }
+      ],
+      "full_statement": "NOT_PROVED",
+      "local_target_verified": true
+    }
+  }
+}
