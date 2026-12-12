@@ -1,0 +1,42 @@
+{
+  "integral_proofs": 0,
+  "objective": 7,
+  "scope": "ABSTRACT_AND_LOCAL_ONLY",
+  "statuses": {
+    "ABSTRACT_COUNTERMODEL": 1,
+    "UNKNOWN": 2
+  },
+  "verified_lemmas": 0,
+  "completed": 3,
+  "pending": 33,
+  "problems": {
+    "Riemann": {
+      "integral": "NOT_PROVED",
+      "attempts": 0
+    },
+    "P_NP": {
+      "integral": "NOT_PROVED",
+      "attempts": 3
+    },
+    "Navier_Stokes": {
+      "integral": "NOT_PROVED",
+      "attempts": 0
+    },
+    "Yang_Mills": {
+      "integral": "NOT_PROVED",
+      "attempts": 0
+    },
+    "BSD": {
+      "integral": "NOT_PROVED",
+      "attempts": 0
+    },
+    "Hodge": {
+      "integral": "NOT_PROVED",
+      "attempts": 0
+    },
+    "Poincare": {
+      "integral": "NOT_PROVED",
+      "attempts": 0
+    }
+  }
+}
